@@ -13,7 +13,7 @@
 | Nome | GitHub (@usuário) | Função no projeto |
 |---|---|---|
 | Enrico Barros de Camargo | @EnricoBcT | Designer e Roteirista |
-| Josué Gabriel Jonko Machado | @joshmach07 | Desenvolvedor |
+| Josué Gabriel Jonko Machado | @joshmach07 | Dev full-stack |
 | Pedro Tomaz Formann | @pedroformannifpr-arch | Documentação |
 
 ---
