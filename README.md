@@ -74,3 +74,7 @@
 | E3 | Fundamentação Teórica | 10% | ✅️ | `docs/E3-fundamentacao-teorica/` |
 | E4 | Metodologia / Materiais e Métodos | 10% | ✅️ | `docs/E4-metodologia/` |
 | E5 | Desenvolvimento do Sistema | 30% | ✅️ | `docs/E5-desenvolvimento/` + `src/` |
+
+
+## 📦 Entregas do 3º Trimestre (status)
+| E6 | Entrega Final do Projeto | ✅️ | `docs/E6-entrega-final/` |
