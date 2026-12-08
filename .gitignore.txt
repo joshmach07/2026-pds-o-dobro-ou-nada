@@ -1,5 +1,0 @@
-# Godot-specific ignores
-.godot/
-/android/
-/build/
-*.tmp
