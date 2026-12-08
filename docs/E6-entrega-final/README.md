@@ -7,7 +7,7 @@
 |---|---|
 | 📄 [Documentação completa (.docx)](./documentacao-final.docx) | Documento editável do projeto |
 | 📕 [Documentação completa (.pdf)](./documentacao-final.pdf) | Versão final da documentação |
-| 🎥 [Apresentação do projeto (Canva)](https://canva.link/8zgkuvfh9sq44nc) | Slides de apresentação da equipe |
+| 🎥 [Apresentação do projeto (Canva)](https://canva.link/8zgkuvfh9sq44nc) ou (https://github.com/joshmach07/2026-pds-o-dobro-ou-nada/blob/main/docs/E6-entrega-final/ODobroOuNada_ApresentaçãoFinal.pdf) | Slides de apresentação da equipe |
 
 ## 🛠️ Tecnologias utilizadas
 
