@@ -54,6 +54,7 @@
 │   ├── E3-fundamentacao-teorica/
 │   ├── E4-metodologia/
 │   └── E5-desenvolvimento/
+│   └── E6-entrega-final/
 ├── diagramas/  ← .drawio + exportações PNG/SVG
 ├── prototipos/  ← exportações/links do Figma
 └── src/  ← código-fonte do sistema
@@ -72,4 +73,4 @@
 | E2 | Capa, Folha de Rosto e Introdução | 10% | ✅️ | `docs/E2-introducao/` |
 | E3 | Fundamentação Teórica | 10% | ✅️ | `docs/E3-fundamentacao-teorica/` |
 | E4 | Metodologia / Materiais e Métodos | 10% | ✅️ | `docs/E4-metodologia/` |
-| E5 | Desenvolvimento do Sistema | 30% |  | `docs/E5-desenvolvimento/` + `src/` |
+| E5 | Desenvolvimento do Sistema | 30% | ✅️ | `docs/E5-desenvolvimento/` + `src/` |
