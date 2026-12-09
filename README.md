@@ -4,7 +4,7 @@
 
 **Disciplina:** Projeto e Desenvolvimento de Sistemas (PDS) · IFPR – Centro de Referência Ponta Grossa · 2026  
 **Curso:** Técnico em Informática Integrado ao Ensino Médio  
-**Orientador:** Prof. Dr. João Henrique Berssanette (GitHub: @Profe-Berssa-IFPR)
+**Orientadora:** Profa. Dra. Ineuza Michels Marçal
 
 ---
 
