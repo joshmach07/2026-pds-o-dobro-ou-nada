@@ -1,0 +1,37 @@
+[background arg="res://cenarios/pc.jpg" fade="0.0"]
+join tomaz (tomaz_reacoes/costas) center
+update tomaz [animation="Bounce" wait="true" repeat="6"]
+morgana (morgana_faces/sorrindo_face): ei!
+[wait time="1.0"]
+[background arg="res://cenarios/1escritório (2).png" fade="0.5" transition="Simple Fade" wait="true"]
+update tomaz (tomaz_reacoes/direita) leftmost [move_time="1.1" move_ease="in"]
+join morgana (morgana_reacoes/esquerda) rightmost [animation="Slide From Right" wait="true"]
+morgana (morgana_reacoes/esquerda): Você pretende trabalhar ou vai voltar a dormir assim que ele sair?
+join tomaz (tomaz_reacoes/calmo) leftmost [mirrored="true"]
+tomaz (tomaz_reacoes/calmo): Estou esperando meu cérebro carregar.
+morgana (morgana_reacoes/pensando): Seu cérebro é lento?
+update tomaz (tomaz_reacoes/calmo2) leftmost [animation="Bounce" repeat="2" mirrored="true"]
+tomaz (tomaz_reacoes/calmo2): Não, não, acho que não...
+update morgana (morgana_reacoes/livro) right [move_time="1.0" move_ease="in"]
+morgana: Organize esses dados, confira os erros e coloque tudo na ordem correta.
+- (Pegar a pasta)
+leave --All-- [length="0.1"]
+[background arg="#000000ff" fade="0.0"]
+(Tomaz pega os arquivos, são papeis muito desorganizados)
+[background arg="res://cenarios/pc.jpg" fade="0.0"]
+join tomaz (tomaz_faces/aborrecido_face) leftmost [animation="Bounce" repeat="3"]
+tomaz (tomaz_faces/aborrecido_face): Ao menos tá em ordem isso?
+join morgana (morgana_faces/feliz_face) rightmost [animation="Bounce" repeat="3"]
+morgana (morgana_faces/sorrindo_face): Não. ;P
+leave 
+[background arg="#000000ff" fade="0.0"]
+(Tomaz começa a organizar os arquivos.)
+[background arg="res://cenarios/pc.jpg" fade="0.0"]
+join tomaz (tomaz_faces/aborrecido_face) leftmost [animation="Bounce In" mirrored="true"]
+tomaz (tomaz_faces/aborrecido_face): Você é sempre tão acolhedora?
+join morgana (morgana_faces/sorrindo_face) rightmost
+morgana (morgana_faces/sorrindo_face): Só com quem dorme durante o expediente.
+tomaz (tomaz_faces/confiante_face): Então estou recebendo tratamento especial.
+morgana (morgana_faces/sorrindo_face): Não se acostume.
+[background arg="res://cenarios/pc.jpg" fade="0.0"]
+[signal arg="pc"]

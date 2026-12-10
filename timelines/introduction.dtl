@@ -1,0 +1,9 @@
+[background arg="res://cenarios/bg_introducao0.png" fade="0.0"]
+Olá jogador! Seja bem vindo à nosso projeto independente. Pronto pra embarcar no mundo dos negócios?
+- sim!
+Então diga-nos uma coisa. Como você pretende ganhar uma grana?
+[background arg="res://cenarios/bg_introducao.png" fade="0.0"]
+- Eu serei responsável.
+	jump rota karina/
+- Vou deixar a vida me levar...
+	jump rota tomaz/

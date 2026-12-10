@@ -1,0 +1,19 @@
+[background arg="res://cenarios/abismo_apostas.jpg" fade="1.5"]
+[wait time="0.5"]
+join karina (karina_reacoes/brava2) center [animation="Fade In" length="1.0"]
+O relatório final mostra um tombo forte na carteira. Karina fecha os olhos por um segundo, sentindo o impacto de ter assumido risco demais sem proteção.
+karina (karina_reacoes/seria2): Eu sabia o que dizia na teoria... mas na prática, deixar o risco engolir a reserva dói bem mais.
+leave karina [animation="Fade Out" length="0.8" wait="true"]
+
+[background arg="res://cenarios/park.jpg" fade="1.5"]
+[wait time="0.5"]
+join karina (karina_reacoes/pensando) left [animation="Fade In" length="1.0"]
+join joka (joka_reacoes/serio) right [animation="Fade In" length="1.0"]
+Do lado de fora, Joka encosta perto dela sem fazer piada dessa vez, percebendo o peso do momento.
+joka (joka_reacoes/serio): Caramba, Karina... dessa vez o tombo foi feio mesmo. Quer que eu diga que foi só um teste de estresse? Porque, sinceramente, nem eu tenho coragem de zoar hoje.
+karina (karina_reacoes/esquerda): Não precisa fingir que está tudo bem, Joka. Eu errei a mão e vou assumir o prejuízo... mas não vou desistir de aprender.
+joka (joka_reacoes/ginde10): Fechado. Se você levantar a cabeça, eu seguro a prancheta pra você não tropeçar de novo.
+karina (karina_reacoes/seria): Hmph... vê se não tropeça você primeiro. Vamos recomeçar do jeito certo.
+leave karina [animation="Fade Out" length="0.8"]
+leave joka [animation="Fade Out" length="0.8" wait="true"]
+[end_timeline]

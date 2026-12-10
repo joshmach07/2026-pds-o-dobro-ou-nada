@@ -1,0 +1,34 @@
+[background arg="res://cenas/comeco.jpg" fade="0.0"]
+Ontem você estava dando seus primeiros passos na escola.
+[background arg="res://cenas/escola.jpg" fade="0.0"]
+Sim, aquele lugar velho, mas que agora parece o lugar mais confortável do mundo.
+Mas de repente...
+[background arg="res://cenas/fim de aula.jpg" fade="1.2" transition="Simple Fade"]
+O sinal final toca.\
+Desta vez, não é só o fim da aula de sexta-feira.\
+É o fim de tudo.
+[background arg="res://cenas/prova.jpg" fade="2.0"]
+join tomaz (tomaz_faces/aborrecido_face) rightmost [mirrored="true"]
+join karina (karina_faces/entediada_face) leftmost [animation="Fade In Up"]
+ambos: Doze anos de rotina resumidos a um pedaço de papel na minha mochila e uma sensação estranha no peito.\
+Enquanto todo mundo gritava e comemorava no pátio, eu só consegui caminhar em silêncio até a saída.
+leave karina
+leave tomaz
+[background arg="res://cenas/formando.jpg" fade="0.0"]
+Então finalmente você se formou no Ensino Médio!\
+Mas aquela pergunta não sai da cabeça....
+[background arg="res://cenas/comemoração.jpg" fade="0.5" transition="Simple Fade"]
+Você comemorou com todos que passaram anos ao seu lado...\
+Mas agora que a coisa ficou realmente séria...
+[background arg="res://cenas/dinheiro.jpg" fade="0.0"]
+O ponto importante da sua carreira chegou.\
+Agora suas notas não importam, aquela papelada ficou pra trás, com toda a experiência que acumulou\
+tá na hora de decidir como vai lidar com seu novo trabalho\:
+- Eu serei responsável.
+	[wait time="1.0"]
+	[signal arg="iniciar_karina"]
+	jump Karina_Dia_01/
+- Vou deixar a vida me levar.
+	[wait time="1.0"]
+	[signal arg="iniciar_tomaz"]
+	jump rota tomaz/

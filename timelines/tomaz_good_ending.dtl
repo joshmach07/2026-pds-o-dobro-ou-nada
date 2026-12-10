@@ -1,0 +1,23 @@
+label tomaz_good_ending_inicio
+
+[background arg="res://cenarios/1casa (4).png" fade="0.5" wait="true"]
+
+O terceiro dia de expediente chega ao fim. Tomaz fecha as planilhas do trabalho e olha para o saldo da conta\: R$ {saldo}.
+
+join tomaz (tomaz_faces/feliz_face) leftmost [animation="Fade In" wait="true"]
+
+tomaz (tomaz_faces/feliz_face): Três dias inteiros sem cair na armadilha de recuperar perdas no impulso. O aluguel está garantido, as contas estão pagas e ainda fechei no lucro.
+
+O celular vibra na mesa com mais uma notificação da DOBRO.BET prometendo "bônus relâmpago".
+update tomaz (tomaz_faces/confiante_face)
+tomaz: Já sei o que fazer rsrs.
+
+leave tomaz [animation="Fade Out" wait="true"]
+[wait time="0.6"]
+
+Ao resistir ao impulso das apostas sem freio e priorizar o trabalho e o planejamento até mesmo na hora da sorte, Tomaz quebrou o ciclo da ansiedade financeira.
+
+No mundo real, a estabilidade não vem de um multiplicador de sorte — vem de controle emocional, reserva de emergência e decisões conscientes no dia a dia.
+
+[signal arg="relatorio_final"]
+[end_timeline]

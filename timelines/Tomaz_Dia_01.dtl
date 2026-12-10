@@ -1,0 +1,620 @@
+# O DOBRO OU NADA
+# Rota de Tomaz — Dia 1
+# Timeline preparada para Dialogic 2 (.dtl)
+
+# =========================================================
+# EVENTO 1 — O DESPERTAR NO TRABALHO
+# =========================================================
+# INÍCIO e 1° dia
+[background arg="res://cenas/apostando.jpg" fade="2.0" transition="Simple Fade" wait="true"]
+[wait time="1.0"]
+join tomaz leftmost
+tomaz (tomaz_faces/confiante_face): BOOM! e é mais uma vitória pra conta do pae! passa a grana logo, que é o dobro ou na-
+william: TOMAAAZ!
+join tomaz (tomaz_faces/confiante_face) leftmost [animation="Slide In Up"]
+tomaz (tomaz_faces/surpreso_face): *pensamento* hum? que estranho... ninguém aqui sabe meu nome...
+update tomaz (tomaz_faces/triste_face)
+william: TOMAZ!!!!!!!!! AAAHHHH!!!!!!
+tomaz (tomaz_faces/aborrecido_face): Que estranho... só mais 5 minutinhos de jogo vai...
+[background arg="res://cenarios/1escritório (3).png" fade="0.0"]
+
+William bate os dedos sobre a mesa.
+join william (william_faces/raiva_face) rightmost [animation="Bounce In" length="0.8" wait="true"]
+
+william (william_faces/raiva_face): TOMAZ!
+join tomaz (tomaz_faces/surpreso_face) leftmost [animation="Bounce In" wait="true" mirrored="true"]
+update william (william_reacoes/serio2) rightmost
+
+william: Você está dormindo no seu primeiro dia de serviço.
+update tomaz (tomaz_reacoes/esquerda) leftmost
+
+Tomaz olha para os documentos, depois para William.
+update tomaz (tomaz_reacoes/pensando) leftmost [mirrored="true"]
+
+tomaz (tomaz_reacoes/pensando): Dormindo? Não. Eu estava analisando os documentos de olhos fechados.
+update william (william_reacoes/apontando) rightmost [animation="Heartbeat" wait="true" repeat="2" z_index="0"]
+
+william (william_reacoes/apontando): Você estava roncando.
+update tomaz (tomaz_reacoes/pensando) leftmost [animation="Shake X" wait="true" mirrored="false"]
+
+tomaz: Era uma análise sonora.
+update william (william_reacoes/serio2) rightmost
+
+william: Você tem dez segundos para sentar direito e começar a trabalhar.
+update tomaz (tomaz_reacoes/acenando) leftmost [animation="Shake X" wait="true" mirrored="true"]
+
+tomaz: Sim, senhor. Mas, para ser justo, ninguém explicou que o trabalho começava tão cedo.
+update william (william_reacoes/serio3) rightmost [animation="Bounce" repeat="2"]
+
+william (william_reacoes/serio2): O expediente começa às oito.
+
+tomaz: Então o problema foi o horário, não o meu sono.
+update william (william_reacoes/serio3) rightmost [animation="Bounce" repeat="2"]
+
+william: Se continuar assim, não chega ao fim da semana.
+update tomaz (tomaz_reacoes/apontando) leftmost [animation="Bounce" repeat="2"]
+
+tomaz: Relaxa, chefe. Eu sou difícil de derrubar.
+update william (william_reacoes/serio) rightmost [animation="Bounce" repeat="2"]
+
+william: Espero que seja difícil de demitir também.
+leave william [animation="Slide To Right" wait="true"]
+
+William se afasta. Tomaz observa o chefe indo embora.
+update tomaz (tomaz_reacoes/calmo) center [animation="Bounce" repeat="2"]
+
+tomaz: Esse homem acorda de mau humor ou dorme de terno?
+leave tomaz [animation="Slide Out Down" wait="true"]
+[background arg="res://cenarios/pc.jpg" fade="0.0" wait="true"]
+join tomaz (tomaz_faces/aborrecido_face) leftmost
+[wait time="2.0" skippable="true"]
+
+# =========================================================
+# EVENTO 2 — MORGANA APRESENTA O TRABALHO
+# =========================================================
+
+Morgana, sentada na mesa ao lado, observou tudo em silêncio. Sua expressão continua séria, mas existe um pequeno brilho divertido em seus olhos.
+join morgana (morgana_faces/seria_face) rightmost [animation="Slide From Right" wait="true"]
+
+morgana (morgana_faces/seria_face): Você pretende trabalhar ou vai voltar a dormir assim que ele sair?
+
+tomaz: Estou esperando meu cérebro carregar.
+update morgana (morgana_faces/seria_face2) rightmost
+
+morgana: Seu cérebro é lento?
+update tomaz (tomaz_faces/triste_face) leftmost [animation="Heartbeat" wait="true" repeat="2"]
+
+tomaz: Não, não... acho que não
+
+Morgana envia alguns arquivos pra Tomaz.
+update morgana (morgana_faces/seria_face3) rightmost
+
+morgana: Organize esses dados, confira os erros e coloque tudo na ordem correta.
+
+Tomaz abre a pasta e encontra várias folhas espalhadas.
+update tomaz (tomaz_faces/aborrecido_face) leftmost
+
+tomaz: Isso aqui está em ordem?
+update morgana (morgana_faces/feliz_face) rightmost
+
+morgana: Não.
+update tomaz (tomaz_faces/triste_face) leftmost
+
+tomaz: Então por que você me entregou?
+update morgana (morgana_faces/feliz_face) rightmost [animation="Heartbeat" wait="true" repeat="2"]
+
+morgana: Porque agora é seu problema.
+leave --All--
+[signal arg="expediente"]
+
+join tomaz (tomaz_reacoes/calmo) leftmost
+join morgana (morgana_faces/seria_face) rightmost
+
+if {desempenho_tomaz} >= 22:
+	morgana (morgana_faces/surpresa_face): ...Espera. A pasta está em ordem e você realmente achou o código duplicado na planilha?
+	morgana (morgana_faces/sorrindo_face): Para quem parecia que ia dormir em cima da mesa, até que você sabe trabalhar.
+	[signal arg="rep +2"]
+elif {desempenho_tomaz} >= 7:
+	morgana (morgana_faces/seria_face): Dá para ver que você tentou, mas ainda deixou ponta solta aí no meio.
+	morgana: Não vai ser demitido hoje, mas também não espere aplausos.
+else:
+	morgana (morgana_faces/brava_face): Eu te pedi duas coisas básicas\: organizar uma pasta e conferir uma planilha.
+	morgana: Se continuar nesse ritmo, não dura até sexta-feira.
+	[signal arg="rep -2"]
+
+# ## ESCOLHA — CONHECER MORGANA
+
+- Você não gosta muito de depender das pessoas, né?
+	update morgana (morgana_reacoes/seria) rightmost
+	Morgana fica séria. Ela responde que prefere fazer tudo sozinha porque não gosta de se decepcionar com os outros. Tomaz percebe que, por trás da postura fria, existe alguém carinhosa e solitária.
+	
+	morgana (morgana_faces/seria_face2): Eu prefiro resolver as coisas sozinha.
+	morgana: Quando você depende demais de alguém, acaba se decepcionando.
+	tomaz (tomaz_reacoes/pensando): Parece cansativo viver esperando o pior das pessoas.
+	morgana (morgana_reacoes/pensando): É menos cansativo do que esperar algo bom e não receber.
+	tomaz (tomaz_faces/confiante_face): Talvez. Mas também dá para encontrar gente que vale a pena.
+	morgana (morgana_faces/seria_face): Talvez. Não estou dizendo que você está errado.
+	tomaz (tomaz_reacoes/divertido): Vou considerar isso uma vitória.
+	morgana (morgana_faces/sorrindo_face): Não estrague o momento.
+	[signal arg="rep +1"]
+
+- Você sempre fala desse jeito ou hoje está se esforçando?
+	morgana (morgana_faces/sorrindo_face): Estou sendo especialmente gentil hoje.
+	tomaz (tomaz_reacoes/divertido): Então devo aproveitar enquanto dura?
+	morgana: Exatamente.
+	tomaz (tomaz_reacoes/acenando): Vou até anotar no calendário.
+	morgana (morgana_faces/seria_face3): Faça isso e eu retiro a gentileza.
+	A rivalidade divertida entre os dois continua.
+
+- Obrigado por me explicar.
+	update morgana (morgana_faces/surpresa_face) rightmost
+	Morgana se surpreende com a sinceridade dele e passa a respeitá-lo um pouco mais.
+	
+	morgana (morgana_faces/seria_face): Não precisa agradecer. Só faça o trabalho direito.
+	tomaz (tomaz_faces/feliz_face): Pode deixar. Vou tentar não decepcionar minha primeira professora.
+	morgana (morgana_faces/seria_face2): Eu não sou sua professora.
+	tomaz (tomaz_reacoes/divertido): Ainda.
+	[signal arg="rep +1"]
+
+# =========================================================
+# EVENTO 3 — WILLIAM AUMENTA O SERVIÇO
+# =========================================================
+
+update tomaz (tomaz_reacoes/divertido) leftmost
+update morgana (morgana_reacoes/seria) center
+Alguns minutos depois, William retorna. Tomaz está trabalhando, mas equilibra uma caneta sobre o lábio, fingindo ter um bigode.
+
+join william (william_reacoes/serio) rightmost [animation="Slide From Right" wait="true"]
+William observa a cena em silêncio.
+
+william (william_faces/serio_face): Isso é necessário?
+
+update tomaz (tomaz_reacoes/calmo) leftmost
+Tomaz remove a caneta.
+
+tomaz: Não. Mas melhora minha concentração.
+
+william (william_reacoes/serio2): Como?
+
+tomaz (tomaz_faces/confiante_face): Eu começo a me levar menos a sério.
+
+william (william_reacoes/apontando): Você deveria se levar mais a sério.
+
+tomaz (tomaz_reacoes/divertido): Já temos o senhor para isso.
+
+update morgana (morgana_faces/sorrindo_face) center
+Morgana abaixa a cabeça, tentando esconder um sorriso.
+
+william (william_faces/raiva_face): Morgana, isso também é engraçado para você?
+
+morgana (morgana_reacoes/seria): Não, chefe.
+
+william: Então por que está sorrindo?
+
+morgana (morgana_reacoes/seria2): Não estou.
+
+william: Está sim.
+
+morgana (morgana_reacoes/seria4): É uma reação involuntária.
+
+tomaz (tomaz_faces/feliz_face2): Viu? Até o rosto dela trabalha contra ela.
+
+leave morgana [animation="Fade Out" wait="true"]
+
+update william (william_reacoes/serio3) rightmost
+William ignora a provocação e coloca outro documento sobre a mesa de Tomaz.
+
+william: Quero isso pronto antes do almoço.
+
+tomaz (tomaz_faces/aborrecido_face): Isso estava no combinado?
+
+william (william_reacoes/confiante): Agora está.
+
+tomaz (tomaz_reacoes/apontando): O senhor adiciona tarefas como quem adiciona tempero na comida?
+
+william: Eu adiciono tarefas porque alguém precisa trabalhar.
+
+tomaz (tomaz_reacoes/pensando): E o senhor trabalha ou só manda?
+
+O escritório fica em silêncio.
+
+update william (william_reacoes/serio) rightmost [animation="Heartbeat" wait="true"]
+William se aproxima lentamente.
+
+william (william_faces/confiante_face): Eu construí esta equipe sabendo trabalhar com todos. Inclusive com pessoas que falam demais.
+
+tomaz (tomaz_faces/feliz_face): Então ainda existe esperança para mim.
+
+william (william_faces/serio_face2): Não disse isso.
+
+William volta para sua mesa.
+
+# ## ESCOLHA — RESPONDER A WILLIAM
+
+- Pode deixar comigo.
+	update tomaz (tomaz_faces/confiante_face) leftmost
+	Tomaz demonstra confiança e tenta provar que merece estar na empresa.
+	
+	tomaz: Pode deixar comigo.
+	william (william_reacoes/confiante): Espero que cumpra o que está dizendo.
+	tomaz (tomaz_reacoes/calmo): Eu também. Seria constrangedor falhar tão cedo.
+	william: Pelo menos você reconhece a possibilidade.
+	[signal arg="rep +1"]
+
+- Se eu fizer isso, ganho aumento?
+	william (william_faces/raiva_face): Você ainda nem recebeu o primeiro salário.
+	tomaz (tomaz_reacoes/divertido): Então estamos começando mal.
+	william (william_reacoes/serio2): Estamos começando exatamente como eu esperava.
+	William fica mais irritado, mas a conversa fortalece o tom cômico da relação.
+
+- Preciso que o senhor explique melhor a prioridade.
+	update tomaz (tomaz_reacoes/pensando) leftmost
+	William percebe que Tomaz não é apenas brincalhão e sabe pedir informações quando necessário.
+	
+	tomaz: Preciso que o senhor explique melhor a prioridade.
+	william (william_faces/pensando_face): Este documento precisa ser conferido primeiro. Depois você termina a organização da pasta que Morgana entregou.
+	tomaz (tomaz_reacoes/calmo): Certo. Assim fica mais fácil.
+	william (william_faces/confiante_face): Perguntar antes de fazer besteira costuma ajudar.
+	tomaz (tomaz_faces/feliz_face): Vou tentar transformar isso em hábito.
+	william: Seria uma novidade agradável.
+	[signal arg="rep +1"]
+
+# =========================================================
+# EVENTO 4 — JOKA CHEGA ATRASADO
+# =========================================================
+
+Pouco antes do almoço, a porta da empresa se abre.
+
+join joka (joka_reacoes/ginde10) center [animation="Bounce In" wait="true"]
+Joka entra usando roupas largas e coloridas, boné e seu bigode pintado. Ele carrega uma caixa apoiada no ombro e boceja como se tivesse acabado de acordar.
+
+joka (joka_reacoes/ginde10): Bom dia, povo trabalhador… ou quase trabalhador.
+
+update william (william_faces/raiva_face) rightmost
+William olha para o relógio.
+
+william (william_reacoes/apontando): Joka, você está atrasado.
+
+joka (joka_reacoes/pose1): Atrasado é uma palavra muito agressiva. Eu prefiro “cheguei depois do esperado”.
+
+william: Você deveria ter chegado há duas horas.
+
+joka (joka_reacoes/ginde10): Então cheguei duas horas depois do esperado.
+
+update tomaz (tomaz_reacoes/divertido) leftmost
+Tomaz se aproxima.
+
+tomaz: Você sempre chega assim?
+
+joka (joka_reacoes/serio): Você sempre dorme no trabalho?
+
+tomaz (tomaz_faces/confiante_face): Só quando o trabalho é muito confortável.
+
+joka (joka_reacoes/ginde10): Gostei de você.
+
+update william (william_reacoes/serio3) rightmost
+William aponta para a caixa.
+
+william: Leve isso ao estoque.
+
+update joka (joka_reacoes/serio2) center
+Joka coloca a caixa no chão.
+
+joka: O estoque fica em qual direção?
+
+william (william_faces/serio_face): Lá.
+
+joka (joka_reacoes/pose1): Excelente. Uma explicação clara e detalhada.
+
+update tomaz (tomaz_faces/feliz_face2) leftmost [animation="Bounce" repeat="2"]
+Tomaz começa a rir.
+
+william (william_faces/raiva_face): Há algum problema?
+
+tomaz (tomaz_reacoes/calmo): Nenhum. Só estou admirando a filosofia de trabalho dele.
+
+joka (joka_reacoes/ginde10): Está vendo? O garoto entende.
+
+william (william_reacoes/serio2): Ele é funcionário há menos de um dia.
+
+joka: E já está aprendendo.
+
+william (william_reacoes/apontando): Vocês dois. Trabalhem.
+leave william [animation="Slide To Right" wait="true"]
+
+join morgana (morgana_faces/seria_face3) rightmost [animation="Fade In" wait="true"]
+morgana (morgana_faces/seria_face3): Isso vai terminar mal.
+
+leave --All--
+
+# =========================================================
+# EVENTO 5 — O PARQUE AO FIM DO EXPEDIENTE
+# =========================================================
+[background arg="res://cenarios/exterior.png" fade="0.0"]
+
+Exterior da empresa — fim da tarde.
+
+join tomaz (tomaz_faces/aborrecido_face) leftmost [animation="Slide From Left" wait="true"]
+join william (william_reacoes/serio) rightmost [animation="Slide From Right" wait="true"]
+
+O expediente termina. William libera todos, mas deixa uma última ordem.
+
+william (william_reacoes/apontando): Amanhã quero os documentos finalizados. E, Tomaz, tente permanecer acordado.
+
+tomaz (tomaz_reacoes/divertido): Não prometo nada.
+
+william (william_faces/serio_face2): Era exatamente essa resposta que eu esperava.
+
+leave william [animation="Slide To Right" wait="true"]
+William entra novamente na empresa.
+
+join morgana (morgana_reacoes/livro) center [animation="Fade In" wait="true"]
+join joka (joka_reacoes/mochila) rightmost [animation="Slide From Right" wait="true"]
+Morgana guarda seus materiais. Joka coloca o boné no lugar e boceja.
+
+joka (joka_reacoes/mochila): Vou passar no parque antes de ir para casa.
+
+tomaz (tomaz_reacoes/pensando): Você vai caminhar?
+
+joka (joka_reacoes/ginde10): Vou sentar.
+
+tomaz (tomaz_reacoes/divertido): Isso é praticamente caminhar com os olhos.
+
+joka: Finalmente alguém entende meu estilo de vida.
+
+update morgana (morgana_reacoes/seria) center
+Morgana olha para Tomaz.
+
+morgana: Você vem?
+
+tomaz (tomaz_reacoes/calmo2): Eu fui convidado ou só estou sendo levado?
+
+morgana (morgana_reacoes/seria2): Você pode escolher.
+
+tomaz (tomaz_reacoes/divertido): Então fui convidado. Parece mais importante.
+
+Os três seguem até o parque do bairro.
+leave --All--
+
+# ## CENA NO PARQUE
+[background arg="res://cenarios/park.jpg" fade="0.0"]
+
+join tomaz (tomaz_reacoes/calmo) leftmost [animation="Slide From Left" wait="true"]
+join joka (joka_reacoes/pose1) center [animation="Fade In" wait="true"]
+
+O parque está movimentado. Algumas crianças brincam, pessoas caminham e Kaique treina passes perto da quadra.
+
+join kaique (kaique_faces/kaique_reacoes/bola) rightmost [animation="Bounce In" wait="true"]
+Ao perceber o grupo, Kaique se aproxima com a bola debaixo do braço.
+
+kaique (kaique_faces/kaique_reacoes/bola): Então vocês também vêm para cá?
+
+tomaz (tomaz_reacoes/divertido): Eu vim investigar se o Joka realmente sabe caminhar.
+
+joka (joka_reacoes/ginde10): Até agora, nenhuma prova foi encontrada.
+
+leave joka [animation="Fade Out" wait="true"]
+join morgana (morgana_reacoes/seria4) center [animation="Fade In" wait="true"]
+
+morgana (morgana_reacoes/seria4): Vocês dois conseguem conversar sem transformar tudo em piada?
+
+tomaz (tomaz_reacoes/pensando): Conseguimos. Mas não queremos.
+
+Kaique olha para Tomaz.
+
+kaique (kaique_faces/kaique_reacoes/confiante): Você sobreviveu ao primeiro dia?
+
+tomaz (tomaz_faces/aborrecido_face): Por pouco. O chefe tentou me matar com documentos.
+
+kaique (kaique_faces/falando_face): E você dormiu de novo?
+
+tomaz (tomaz_reacoes/calmo): ...
+
+leave morgana [animation="Fade Out" wait="true"]
+join joka (joka_reacoes/pose1) center [animation="Fade In" wait="true"]
+
+joka (joka_reacoes/pose1): Ele dorme com compromisso.
+
+leave joka [animation="Fade Out" wait="true"]
+join morgana (morgana_reacoes/sentada) center [animation="Fade In" wait="true"]
+Morgana se senta em um banco.
+
+morgana (morgana_reacoes/sentada): William vai acabar expulsando vocês dois.
+
+leave morgana [animation="Fade Out" wait="true"]
+join joka (joka_reacoes/sentado) center [animation="Fade In" wait="true"]
+
+joka (joka_reacoes/sentado): William fala isso desde que eu comecei a fazer bicos lá.
+
+tomaz (tomaz_reacoes/pensando): E você ainda está lá?
+
+joka (joka_reacoes/pose1): Sou como uma dívida antiga. Ninguém consegue se livrar de mim.
+
+leave joka [animation="Fade Out" wait="true"]
+join morgana (morgana_reacoes/seria2) center [animation="Fade In" wait="true"]
+
+[background arg="res://cenarios/park2.jpg" fade="0.0"]
+
+update kaique (kaique_faces/kaique_reacoes/boladominio) rightmost [animation="Bounce" repeat="2"]
+Kaique começa a fazer embaixadinhas.
+
+tomaz (tomaz_reacoes/pensando): Vai jogar até escurecer?
+
+kaique (kaique_faces/kaique_reacoes/boladominio): Talvez.
+
+morgana (morgana_reacoes/seria2): Você não tem aula amanhã?
+
+kaique (kaique_faces/kaique_reacoes/confiante): Tenho. Mas não vou deixar de treinar por causa disso.
+
+tomaz (tomaz_reacoes/calmo): Isso se chama dedicação.
+
+kaique (kaique_faces/kaique_reacoes/confiante): Isso se chama tentar ter um futuro.
+
+Por alguns segundos, ninguém faz piada.
+
+update kaique (kaique_faces/kaique_reacoes/pose) rightmost
+Kaique olha para a própria perna e a movimenta discretamente.
+
+tomaz (tomaz_reacoes/pensando): Está sentindo alguma coisa?
+
+kaique (kaique_faces/confianca_face): Não.
+
+tomaz: Você respondeu rápido demais.
+
+kaique (kaique_faces/kaique_reacoes/confiante): Eu disse que não.
+
+update morgana (morgana_faces/seria_face2) center
+Morgana observa a cena, mais atenta.
+
+morgana: Se estiver machucado, não force.
+
+kaique: Eu sei cuidar de mim.
+
+leave morgana [animation="Fade Out" wait="true"]
+join joka (joka_reacoes/serio) center [animation="Fade In" wait="true"]
+
+joka (joka_reacoes/serio): Todo mundo diz isso até precisar de alguém para levar gelo.
+
+kaique (kaique_faces/falando_face): Eu não preciso de ninguém.
+
+tomaz (tomaz_reacoes/calmo): Beleza, campeão. Mas aceitar ajuda não faz ninguém fraco.
+
+Kaique fica quieto. Ele não parece convencido, mas também não discute.
+
+leave joka [animation="Fade Out" wait="true"]
+leave kaique [animation="Fade Out" wait="true"]
+
+# ## ESCOLHA — CONVERSA NO PARQUE
+
+- Perguntar sobre o sonho de Kaique.
+	join kaique (kaique_faces/confianca_face) rightmost [animation="Fade In" wait="true"]
+	tomaz (tomaz_reacoes/calmo): Você quer jogar profissionalmente?
+	kaique (kaique_faces/confianca_face): Quero ganhar dinheiro com isso e ajudar minha família. Só não conta para ninguém que eu falei sério.
+	Kaique passa a confiar mais em Tomaz.
+	
+	kaique (kaique_faces/kaique_reacoes/bola): Não é só jogar bola. Eu queria conseguir dar uma vida melhor para minha família.
+	tomaz (tomaz_faces/feliz_face): É um motivo e tanto.
+	kaique (kaique_faces/falando_face): É. Só não quero que fiquem me tratando como se eu já tivesse conseguido.
+	tomaz (tomaz_reacoes/divertido): Então vou esperar você conseguir primeiro.
+	kaique (kaique_faces/confianca_face): Pode cobrar depois.
+	[signal arg="rep +1"]
+
+- Perguntar por que Joka faz tantos bicos.
+	join joka (joka_reacoes/ginde10) rightmost [animation="Fade In" wait="true"]
+	tomaz (tomaz_reacoes/calmo): Você trabalha em vários lugares. Não pensa em arrumar algo fixo?
+	joka (joka_reacoes/ginde10): Penso. Só ainda não encontrei um lugar que aceite meu talento, meu sono e meu bigode.
+	Depois de brincar, Joka admite que quer comprar uma casa própria e não quer dar desgosto à família.
+	
+	joka (joka_faces/serio_face): Falando sério, eu queria ter meu canto. Uma casa minha, sabe?
+	tomaz (tomaz_reacoes/pensando): Imagino.
+	joka (joka_reacoes/sentado): Minha família já fez muita coisa por mim. Não quero ser motivo de preocupação para eles.
+	tomaz (tomaz_faces/confiante_face): Você não parece alguém que desiste fácil.
+	joka (joka_reacoes/ginde10): Não desisto. Só tiro umas sonecas estratégicas no caminho.
+	[signal arg="rep +1"]
+
+- Perguntar por que Morgana é tão fechada.
+	join morgana (morgana_reacoes/pensando) rightmost [animation="Fade In" wait="true"]
+	tomaz (tomaz_reacoes/calmo): Você sempre fica na sua assim?
+	morgana (morgana_reacoes/pensando): Eu não fico na minha. Eu apenas não desperdiço energia.
+	tomaz (tomaz_reacoes/pensando): E nunca sente vontade de ter alguém por perto?
+	Morgana olha para o movimento do parque.
+	morgana (morgana_reacoes/seria2): Talvez. Mas não vou sair contando isso para qualquer um.
+	Tomaz percebe que, por trás da seriedade, Morgana gostaria de encontrar alguém especial.
+	
+	morgana (morgana_reacoes/seria): Não é que eu não goste de companhia.
+	tomaz (tomaz_reacoes/divertido): Só não gosta de qualquer companhia?
+	morgana (morgana_reacoes/acenando): Exatamente.
+	tomaz (tomaz_faces/feliz_face): Então vou tentar não entrar na lista dos irritantes.
+	morgana (morgana_faces/seria_face3): Você já entrou.
+	tomaz (tomaz_faces/surpreso_face): Nossa. E eu achando que estava indo bem.
+	morgana (morgana_faces/sorrindo_face): Eu não disse que era uma lista definitiva.
+	[signal arg="rep +1"]
+
+- Apenas aproveitar o momento.
+	join joka (joka_reacoes/sentado) center [animation="Fade In" wait="true"]
+	join kaique (kaique_faces/falando_face) rightmost [animation="Fade In" wait="true"]
+	Tomaz não aprofunda a conversa com ninguém, mas o grupo passa a noite em um clima leve, com Joka fazendo piadas e Kaique tentando fingir que não está se divertindo.
+	
+	joka (joka_reacoes/sentado): Sabe, fazia tempo que eu não ficava aqui sem ter que correr para outro serviço.
+	kaique (kaique_faces/falando_face): Você está dizendo isso porque está sentado.
+	joka (joka_reacoes/ginde10): Exatamente. Finalmente alguém respeita meu talento.
+	leave kaique [animation="Fade Out" wait="true"]
+	join morgana (morgana_faces/sorrindo_face) rightmost [animation="Fade In" wait="true"]
+	morgana (morgana_faces/sorrindo_face): O talento de não fazer nada?
+	joka: Não é para qualquer um.
+	update tomaz (tomaz_reacoes/divertido) leftmost
+	Tomaz ri junto com os outros.
+
+leave --All--
+
+# =========================================================
+# EVENTO FINAL — INDO PARA CASA
+# =========================================================
+
+O céu começa a escurecer.
+
+join tomaz (tomaz_reacoes/calmo) leftmost [animation="Fade In" wait="true"]
+join morgana (morgana_reacoes/livro) center [animation="Fade In" wait="true"]
+join joka (joka_reacoes/mochila) rightmost [animation="Fade In" wait="true"]
+
+morgana (morgana_faces/seria_face): Está ficando tarde. Eu vou embora.
+
+joka (joka_reacoes/mochila): Eu também. Minha cama está sentindo minha falta.
+
+tomaz (tomaz_reacoes/divertido): Sua cama sente ou você sente falta dela?
+
+joka (joka_reacoes/ginde10): Os dois. É uma relação séria.
+
+leave morgana [animation="Fade Out" wait="true"]
+join kaique (kaique_faces/kaique_reacoes/bola) center [animation="Slide From Right" wait="true"]
+Kaique pega a bola e começa a caminhar para o outro lado da praça.
+
+tomaz (tomaz_faces/feliz_face): Até amanhã, Ike.
+
+kaique (kaique_faces/falando_face): Não me chama assim.
+
+tomaz (tomaz_reacoes/acenando): Até amanhã, Kaique.
+
+kaique (kaique_faces/confianca_face): Melhor.
+
+leave kaique [animation="Slide To Right" wait="true"]
+Kaique segue seu caminho.
+
+join morgana (morgana_reacoes/acenando) center [animation="Fade In" wait="true"]
+Morgana ajeita os cabelos ruivos e olha para Tomaz.
+
+morgana (morgana_faces/sorrindo_face): Você vai conseguir chegar em casa sem dormir no caminho?
+
+tomaz (tomaz_faces/confiante_face): Só existe uma maneira de descobrir.
+
+morgana (morgana_faces/seria_face2): Não transforme isso em desafio.
+
+tomaz (tomaz_reacoes/divertido): Agora virou desafio.
+
+joka (joka_reacoes/ginde10): Boa noite, cabelo azul. Tenta não ser demitido amanhã.
+
+tomaz (tomaz_reacoes/acenando): Boa noite, bigode falso. Tenta chegar no horário.
+
+joka: Não prometo nada.
+
+leave morgana [animation="Slide To Left" wait="true"]
+leave joka [animation="Slide To Right" wait="true"]
+
+update tomaz (tomaz_reacoes/calmo) center
+Tomaz finalmente começa a caminhar para casa.
+
+O primeiro dia foi cansativo, confuso e cheio de provocações. Ele ainda não sabe se aquele emprego vai ajudá-lo a alcançar seus objetivos, mas já entendeu que a empresa não é apenas um lugar para ganhar dinheiro.
+
+Ali existem pessoas complicadas, sonhos escondidos e conflitos que estão apenas começando.
+
+update tomaz (tomaz_faces/feliz_face) center
+Tomaz olha para as luzes do bairro e sorri.
+
+tomaz (tomaz_faces/feliz_face): Primeiro dia concluído. Amanhã eu tento não dormir.
+
+Ele dá mais três passos, boceja e continua andando.
+
+tomaz (tomaz_reacoes/divertido): Talvez.
+[signal arg="checkpoint tomaz_dia_02"]
+jump tomaz_dia_02/
+[end_timeline]

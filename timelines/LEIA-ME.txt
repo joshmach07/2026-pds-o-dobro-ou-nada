@@ -1,0 +1,22 @@
+TOMAZ — DIA 02 — VERSÃO REVISADA
+
+Arquivo de timeline:
+dialogic/timelines/tomaz_dia_02.dtl
+
+Base: roteiro correto "Rota de Tomaz — Dia 2: Uma oportunidade suspeita".
+
+PADRÃO DOS PERSONAGENS
+tomaz, william, morgana, joka, candido, kaique.
+Todos em minúsculas e sem acentos.
+
+INTEGRAÇÃO DO EXPEDIENTE
+O ponto está marcado logo após William entregar a pasta e Tomaz dizer "Já comecei".
+A fonte do projeto confirma que existe expediente com tutorial e modo normal, mas não informa o nome da função/cena usada para iniciá-lo. Por isso, deixei um marcador explícito em vez de inventar uma chamada. A integração deve chamar o modo normal, não o tutorial, e retornar a timeline no label "apos_expediente".
+
+SISTEMA DE APOSTAS
+O início está marcado depois da conversa opcional com Cândido e antes do parque. Esse é o ponto recomendado para abrir a primeira aposta real, conectada ao sistema financeiro. Ao terminar, a interface deve devolver o fluxo ao label "cena_final_parque".
+As apostas de brincadeira com Joka e o desafio com Kaike são narrativos e não devem alterar o saldo.
+
+IMPORTANTE
+Este arquivo organiza o fluxo e marca os pontos de integração, mas ainda não é uma integração funcional do expediente ou da interface de apostas. É necessário substituir os marcadores pela chamada real já usada no projeto.
+A sintaxe e as escolhas devem ser testadas na instalação Dialogic 2 do projeto. As descrições de ação entre parênteses são lembretes de encenação, não falas destinadas a aparecer ao jogador.

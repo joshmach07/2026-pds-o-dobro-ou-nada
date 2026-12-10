@@ -1,0 +1,69 @@
+# O DOBRO OU NADA — BAD ENDING (FALÊNCIA)
+# Timeline: bad_ending_falencia.dtl
+
+label bad_ending_inicio
+
+# Dica: se criar o cenário simbólico, salve como "res://cenarios/abismo_apostas.png"
+# Enquanto não criar, pode deixar "res://cenarios/1casa (4).png"
+[background arg="res://cenarios/abismo_apostas.jpg" fade="0.8" wait="true"]
+
+O silêncio pesa no ambiente escuro. A única luz vem do brilho vermelho da tela, onde o saldo marca R$ {saldo}.
+join tomaz (tomaz_faces/desespero_face) leftmost [animation="Shake X" wait="true"]
+
+tomaz (tomaz_faces/desespero_face): Não… espera. Deu 0.00x de novo?
+
+Tomaz respira rápido, com os olhos fixos na linha vermelha que despencou em menos de um segundo.
+
+tomaz (tomaz_faces/desespero_face): Eu estava ganhando… faltava só uma rodada para recuperar tudo o que eu tinha perdido antes. Só uma!
+
+Ele tenta clicar em "APOSTAR AGORA" repetidas vezes, mas o botão fica cinza. Não sobrou dinheiro nem para a aposta mínima.
+
+update tomaz (tomaz_faces/arrependido_face) leftmost
+tomaz (tomaz_faces/arrependido_face): Era o dinheiro do aluguel. Era a reserva que eu passei meses juntando para finalmente organizar a minha vida…
+
+As notificações do celular começam a acender no escuro, uma atrás da outra, como um cerco se fechando.
+
+Uma cobrança automática do banco. Um aviso de conta vencida. E uma mensagem de Morgana.
+
+morgana: "Tomaz, revisei sua parte dos relatórios de hoje. Você deixou vários erros passarem no fim do expediente. Amanhã precisamos conversar antes do William ver."
+
+update tomaz (tomaz_faces/arrependido_face) leftmost
+tomaz (tomaz_faces/arrependido_face): Eu passei o dia inteiro preso nesse gráfico… achando que ia resolver minha vida com um clique.
+
+Na mente de Tomaz, passam as imagens de quem estava ao lado dele tentando construir algo de verdade.
+join joka (joka_faces/serio_face) rightmost
+join kaique (kaique_faces/confianca_face) right
+
+tomaz (tomaz_faces/arrependido_face): O Joka faz três bicos diferentes para juntar dinheiro e comprar uma casa. O Kaique treina até de noite machucado para ajudar a família.
+leave joka
+leave kaique
+
+tomaz (tomaz_faces/arrependido_face): E eu… eu joguei fora em minutos o que eu não tenho como pagar em meses.
+
+O celular vibra mais uma vez na escuridão. É uma ligação da mãe de Tomaz perguntando se ele precisa de ajuda com as contas desse mês.
+
+update tomaz (tomaz_faces/desespero_face) leftmost
+tomaz (tomaz_faces/desespero_face): Não… agora não…
+
+Tomaz olha para a tela, sente um nó na garganta e recusa a chamada.
+
+update tomaz (tomaz_faces/arrependido_face) leftmost
+tomaz (tomaz_faces/arrependido_face): Eu não tenho coragem nem de atender. Vou ter que mentir de novo… inventar que o salário atrasou, pedir emprestado, me afundar mais para cobrir o buraco de hoje.
+
+Ele desliga a tela. O pouco que restava de luz desaparece, deixando Tomaz sozinho no escuro.
+
+leave tomaz [animation="Fade Out" wait="true"]
+[wait time="1.2"]
+
+# =========================================================
+# EPÍLOGO E CONSCIENTIZAÇÃO
+# =========================================================
+
+Nos dias seguintes, a ansiedade tomou conta da rotina de Tomaz. Sem reservas e endividado, o trabalho deixou de ser uma oportunidade de crescimento e virou apenas uma corrida desesperada para pagar juros.
+
+Plataformas de apostas online são projetadas com vantagens matemáticas fixas e gatilhos visuais para estimular a falsa sensação de controle — fazendo você acreditar que a próxima rodada vai recuperar tudo.
+
+No fim, a casa sempre ganha.
+
+[signal arg="relatorio_falencia"]
+[end_timeline]

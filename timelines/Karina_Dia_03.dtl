@@ -1,0 +1,58 @@
+[background arg="res://cenarios/entrada_escritorio.png" fade="0.0" transition="Fade"]
+[wait time="0.5"]
+join karina (karina_reacoes/seria) center [animation="Fade In" length="1.0"]
+Terceiro dia. Karina chega cedo com uma pasta de metas na mão e respira fundo antes de entrar.
+karina (karina_reacoes/pensando): Hoje fecha o ciclo da avaliação. Não adianta ter sorte num dia isolado se você perde a cabeça no seguinte.
+leave karina [animation="Fade Out" length="0.8" wait="true"]
+
+[background arg="res://cenarios/1escritório (4).png" fade="0.0" transition="Fade"]
+[wait time="0.5"]
+join karina (karina_reacoes/seria) leftmost [animation="Fade In" length="1.0"]
+join william (william_reacoes/serio) center [animation="Fade In" length="1.0"]
+join morgana (morgana_reacoes/seria2) rightmost [animation="Fade In" length="1.0"]
+No escritório, William avalia o desempenho da equipe enquanto Morgana organiza os comprovantes de fechamento.
+william (william_reacoes/confiante): O mercado não perdoa improviso. Quem planeja horizonte de tempo, tolerância a risco e reserva de emergência dorme tranquilo mesmo quando o painel fica vermelho.
+morgana (morgana_reacoes/seria): E quem confunde curiosidade com estratégia costuma descobrir tarde demais o custo de cada decisão precipitada.
+karina (karina_reacoes/seria2): Paciência e critério valem mais que euforia. No fim, a consistência é o que constrói patrimônio de verdade.
+leave william [animation="Fade Out" length="0.8"]
+leave morgana [animation="Fade Out" length="0.8" wait="true"]
+A porta se abre devagar. Joka aparece segurando uma caneca com as duas mãos e um sorriso desarmado.
+join joka (joka_reacoes/ginde10) center [animation="Fade In" length="1.0"]
+join kaique (kaique_faces/kaique_reacoes/confiante) rightmost [animation="Fade In" length="1.0"]
+joka (joka_reacoes/ginde10): Bom dia, equipe... e bom dia especial para a chefe das planilhas. Trouxe o café sem açúcar e sem acidentes, como prometido.
+karina (karina_reacoes/esquerda): Demorou, hein? Achei que tinha se perdido no caminho de novo.
+joka (joka_reacoes/pose1): Olha o cuidado, ela até contou os minutos. Admita\: você sente falta das minhas ideias mirabolantes quando o escritório fica calmo demais.
+karina (karina_reacoes/brava): Eu sinto falta de paz e de relatórios sem correção de última hora, seu bobo! Não viaja!
+kaique (kaique_faces/kaique_reacoes/pose): Haha, vocês dois fazem uma dupla e tanto. Eu já anotei aqui\: o Joka puxa a criatividade e a Karina segura o freio de mão pra ninguém bater no muro.
+karina (karina_reacoes/divertida): Alguém precisa manter os pés no chão neste lugar, Kaique. Mas... valeu pelo café, Joka. Hoje estava mesmo precisando.
+joka (joka_reacoes/ginde10): Sabia que ia gostar. Missão cumprida!
+leave karina [animation="Fade Out" length="0.8"]
+leave joka [animation="Fade Out" length="0.8"]
+leave kaique [animation="Fade Out" length="0.8" wait="true"]
+
+[background arg="res://cenarios/living_room_trabalho.png" fade="0.0" transition="Fade"]
+[wait time="0.5"]
+join karina (karina_reacoes/pensando) left [animation="Fade In" length="1.0"]
+join morgana (morgana_reacoes/pensando) right [animation="Fade In" length="1.0"]
+No saguão, Karina revisa seus números antes do fechamento enquanto Morgana acompanha a conversa.
+morgana (morgana_reacoes/pensando): Você encarou os primeiros dias com bastante cabeça fria, Karina. Mas o teste de verdade vem quando o resultado aparece e você precisa decidir o próximo passo.
+karina (karina_reacoes/seria): Eu sei. Meu foco continua o mesmo\: construir minha reserva, estudar com tranquilidade e não deixar a ansiedade mandar nas minhas escolhas.
+leave karina [animation="Fade Out" length="0.8"]
+leave morgana [animation="Fade Out" length="0.8" wait="true"]
+
+[background arg="res://cenarios/predio_fora.jpg" fade="0.0" transition="Fade"]
+[wait time="0.5"]
+join karina (karina_reacoes/seria) left [animation="Fade In" length="1.0"]
+join candido (candido_reacoes/calmo) right [animation="Fade In" length="1.0"]
+Na saída do prédio, Cândido observa o pôr do sol perto do jardim enquanto Karina se aproxima.
+candido (candido_reacoes/calmo): Chegou ao fim do terceiro dia. Agora é hora de olhar pra trás, ver o que deu certo e assumir a responsabilidade pelas suas escolhas.
+karina (karina_reacoes/pazeamor): Obrigada por tudo, senhor Cândido. Aprendi muito mais do que só números nesses dias.
+candido (candido_reacoes/animado): Que a sua colheita seja firme e merecida, Karina.
+leave candido [animation="Fade Out" length="0.8" wait="true"]
+leave karina [animation="Fade Out" length="0.8" wait="true"]
+
+[background arg="res://cenarios/2casa (1).png" fade="0.0" transition="Fade"]
+[wait time="0.5"]
+join karina (karina_reacoes/pazeamor) center [animation="Fade In" length="1.0"]
+Em casa, Karina abre o aplicativo para ver o fechamento final da carteira e descobrir o resultado da sua jornada.
+[signal arg="karina_finalizar_demo"]

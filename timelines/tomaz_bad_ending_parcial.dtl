@@ -1,0 +1,25 @@
+label tomaz_parcial_inicio
+
+[background arg="res://cenarios/1casa (4).png" fade="0.5" wait="true"]
+
+O terceiro dia chega ao fim. Tomaz abre o aplicativo do banco em silêncio e encara o saldo final: R$ {saldo}.
+
+join tomaz (tomaz_faces/triste_face) center [animation="Fade In" wait="true"]
+
+tomaz (tomaz_faces/triste_face): Não perdi tudo… mas saí com menos do que eu tinha quando comecei.
+
+Ele olha para as notificações acumuladas de apostas e para as contas sobre a mesa. O dinheiro que deveria ter crescido com o trabalho acabou corroído pelas tentativas de "recuperar só mais uma rodada".
+
+tomaz (tomaz_faces/triste_face): Passei três dias na tensão, arriscando o meu suado dinheiro, para terminar no vermelho. Não valeu a pena.
+
+leave tomaz [animation="Fade Out" wait="true"]
+[wait time="0.6"]
+
+[background arg="res://cenarios/abismo_apostas.jpg" fade="0.7" wait="true"]
+
+Nem toda perda financeira acontece de uma vez. Muitas vezes, o prejuízo vem aos poucos — corroendo o patrimônio e o esforço do trabalho dia após dia.
+
+Na educação financeira, empatar ou terminar abaixo do ponto de partida após assumir riscos desnecessários também é um alerta: sem disciplina e limite de perda, a casa sempre fica com a vantagem.
+
+[signal arg="relatorio_final"]
+[end_timeline]

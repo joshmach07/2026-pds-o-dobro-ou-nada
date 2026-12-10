@@ -1,0 +1,72 @@
+[background arg="res://cenarios/entrada_escritorio.png" transition="Fade"]
+[wait time="0.5"]
+join karina (karina_reacoes/pazeamor) center [animation="Fade In" length="1.0"]
+Segundo dia de estágio. Karina chega mais confiante e confere a notificação no celular\: o auxílio do estágio caiu na conta.
+karina (karina_reacoes/divertida): Nada como começar o dia vendo saldo positivo antes mesmo de bater o ponto. Agora é não deixar esse dinheiro escorrer pelo ralo... e torcer para o Joka não explodir outro eletrodoméstico hoje.
+leave karina [animation="Fade Out" length="0.8" wait="true"]
+
+[background arg="res://cenarios/1escritório (4).png" transition="Fade"]
+[wait time="0.5"]
+join karina (karina_reacoes/seria) leftmost [animation="Fade In" length="1.0"]
+join william (william_reacoes/serio) center [animation="Fade In" length="1.0"]
+join morgana (morgana_reacoes/livro) rightmost [animation="Fade In" length="1.0"]
+No escritório, William projeta gráficos de variação de mercado na tela enquanto Morgana distribui relatórios impressos.
+william (william_reacoes/apontando): Hoje vamos tratar de diversificação. Muitos iniciantes colocam todo o capital em um único ativo porque ele subiu na semana passada.
+morgana (morgana_reacoes/seria): E quando esse setor sofre uma queda brusca, o investidor entra em pânico, vende no prejuízo e culpa o mercado.
+karina (karina_reacoes/pensando): É o clássico erro de misturar reserva de emergência com renda variável. Se o dinheiro tem prazo curto, ele não pode ficar exposto a oscilações fortes.
+william (william_reacoes/confiante): Exato. Renda fixa garante liquidez e estabilidade; renda variável traz potencial de crescimento no longo prazo, mas exige estômago para suportar dias negativos.
+morgana (morgana_reacoes/pensando): Resumindo\: não coloque todos os ovos na mesma cesta, principalmente se a cesta estiver sendo carregada pelo Joka.
+leave william [animation="Fade Out" length="0.8"]
+leave morgana [animation="Fade Out" length="0.8" wait="true"]
+A porta se abre com entusiasmo. Joka entra trazendo um visitante que equilibra uma bola de futebol no ombro.
+join joka (joka_reacoes/pose1) center [animation="Fade In" length="1.0"]
+join kaique (kaique_faces/kaique_reacoes/boladominio) rightmost [animation="Fade In" length="1.0"]
+joka (joka_reacoes/pose1): Pessoal, esse é o Kaique! Ele veio fechar a parceria do torneio beneficente da empresa e disse que entende tudo de estratégia!
+kaique (kaique_faces/kaique_reacoes/confiante): E aí! No campo e no bolso a regra é a mesma\: se você só fica na defesa, não ganha o campeonato. Tem que ir pro ataque!
+karina (karina_reacoes/seria2): Ir para o ataque sem defesa organizada é o jeito mais rápido de tomar uma goleada no contra-ataque.
+kaique (kaique_faces/kaique_reacoes/pose): Gostei da resposta! Você deve ser a Karina. O Joka falou que você é a rainha das planilhas por aqui.
+joka (joka_reacoes/ginde10): Eu falei que ela tem alergia a lucro fácil, mas no fundo ela adora minhas ideias. Olha a carinha dela tentando não sorrir.
+karina (karina_reacoes/brava): Eu não estou tentando não sorrir, seu irresponsável! E não distorça o que eu disse — se eu não ficasse de olho em você, já teria gastado o vale-transporte em curso de milagre financeiro!
+joka (joka_reacoes/pose1): Ih, olha aí, Kaique. Ela admitiu que fica de olho em mim. É quase uma fã encubada.
+karina (karina_reacoes/brava2): N-não é isso! É só controle de danos! Alguém neste escritório precisa impedir você de virar estatística de inadimplência!
+kaique (kaique_faces/kaique_reacoes/frente): Haha, calma lá, Joka. Coragem não é loucura. Eu arrisco no drible quando tenho espaço, não na frente da minha própria área. Com dinheiro é igual\: separo o que paga minhas contas e só arrisco o que posso esperar render.
+karina (karina_reacoes/divertida): Viu só, Joka? Até o atacante sabe que precisa de goleiro e zagueiro.
+joka (joka_reacoes/serio2): Traição ao vivo. Vou buscar um café antes que vocês dois montem uma aula de economia esportiva... mas vou trazer um pra você também, senhora Planilha, sem explodir a máquina dessa vez.
+karina (karina_reacoes/esquerda): Hmph... que seja sem açúcar. E vê se não derruba no teclado!
+leave karina [animation="Fade Out" length="0.8"]
+leave joka [animation="Fade Out" length="0.8"]
+leave kaique [animation="Fade Out" length="0.8" wait="true"]
+
+[background arg="res://cenarios/almoco.png" transition="Fade"]
+[wait time="0.5"]
+join karina (karina_reacoes/pensando) left [animation="Fade In" length="1.0"]
+join kaique (kaique_faces/kaique_reacoes/sentado) right [animation="Fade In" length="1.0"]
+Na hora do almoço, Karina e Kaique conversam no saguão enquanto revisam o orçamento do evento beneficente.
+kaique (kaique_faces/kaique_reacoes/sentado): Sendo sincero, Karina, eu ganho uns trocados com campeonatos e patrocínios locais, mas às vezes o dinheiro some e eu nem vejo pra onde foi.
+karina (karina_reacoes/seria): Acontece com quase todo mundo que tem renda variável. Quando entra mais dinheiro num mês, a gente aumenta o padrão de vida. Aí no mês fraco, a conta não fecha.
+kaique (kaique_faces/kaique_reacoes/frente): Pior que é verdade. Compro chuteira nova, pago lanche pra galera, e quando preciso viajar pra um torneio fico apertado.
+karina (karina_reacoes/pazeamor): O segredo é definir uma porcentagem fixa para investir assim que o dinheiro cai. Primeiro você paga o seu futuro, depois gasta o que sobrar sem culpa.
+kaique (kaique_faces/kaique_reacoes/confiante): Pagar o próprio futuro primeiro... gostei disso. E relaxa, dá pra ver que você pega no pé do Joka porque se importa com o cara.
+karina (karina_reacoes/brava): E-eu só me importo com o patrimônio alheio sendo desperdiçado! É deformação profissional!
+kaique (kaique_faces/kaique_reacoes/pose): Sei, sei... valeu pela dica, Karina!
+leave karina [animation="Fade Out" length="0.8"]
+leave kaique [animation="Fade Out" length="0.8" wait="true"]
+
+[background arg="res://cenarios/exterior.png" transition="Fade"]
+[wait time="0.5"]
+join karina (karina_reacoes/seria) left [animation="Fade In" length="1.0"]
+join candido (candido_reacoes/cafe) right [animation="Fade In" length="1.0"]
+No fim do expediente, Karina encontra Cândido na entrada tomando um café tranquilo.
+candido (candido_reacoes/cafe): Segundo dia concluído. E pelo jeito hoje teve reforço esportivo na equipe.
+karina (karina_reacoes/divertida): Pois é! O Kaique trouxe uma analogia ótima\: investir é como montar um time. Precisa de defesa segura e ataque bem calculado. E o Joka até conseguiu me trazer um café inteiro hoje, sem nenhuma explosão.
+candido (candido_reacoes/calmo2): Olha só, o rapaz está aprendendo. E você também parece estar se divertindo mais do que admite.
+karina (karina_reacoes/esquerda): Eu não estou me divertindo, senhor Cândido, estou apenas... mantendo o ambiente de trabalho produtivo! Até amanhã!
+candido (candido_reacoes/animado): Até amanhã, Karina. Bom descanso!
+leave candido [animation="Fade Out" length="0.8" wait="true"]
+leave karina [animation="Fade Out" length="0.8" wait="true"]
+
+[background arg="res://cenarios/2casa (1).png" transition="Fade"]
+[wait time="0.5"]
+join karina (karina_reacoes/pazeamor) center [animation="Fade In" length="1.0"]
+Em casa, Karina abre a corretora para conferir o rendimento do primeiro dia e decidir onde aplicar o auxílio que recebeu hoje.
+[signal arg="karina_investir_dia_2"]

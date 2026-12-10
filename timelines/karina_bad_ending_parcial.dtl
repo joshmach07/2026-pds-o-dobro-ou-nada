@@ -1,0 +1,19 @@
+[background arg="res://cenarios/karina_bad.jpg" fade="1.5"]
+[wait time="0.5"]
+join karina (karina_reacoes/pensando) center [animation="Fade In" length="1.0"]
+Karina olha para o fechamento da carteira. Não houve quebra total, mas o saldo ficou abaixo da meta planejada para a faculdade.
+karina (karina_reacoes/seria2): Não deu ruim de tudo, mas também não chegou onde eu queria. Faltou afinar o ritmo e manter o plano sem hesitar.
+leave karina [animation="Fade Out" length="0.8" wait="true"]
+
+[background arg="res://cenarios/living_room_trabalho.png" fade="1.5"]
+[wait time="0.5"]
+join karina (karina_reacoes/seria) left [animation="Fade In" length="1.0"]
+join joka (joka_reacoes/serio2) right [animation="Fade In" length="1.0"]
+No saguão, Joka se aproxima com cara de quem também está revisando as próprias anotações.
+joka (joka_reacoes/serio2): Ei... vi a cara de quem tá fazendo autocrítica de planilha. Não foi nocaute, pelo menos. Dá pra virar o placar no próximo round.
+karina (karina_reacoes/brava): Eu não preciso de palestra esportiva agora, Joka! Só estou ajustando minhas projeções... mas até que você tem razão numa coisa\: o jogo não acabou.
+joka (joka_reacoes/pose1): Opa, o Joka acertou uma! Já posso colocar isso no currículo?
+karina (karina_reacoes/divertida): Nem sonhando, seu folgado. Mas obrigada por tentar animar.
+leave karina [animation="Fade Out" length="0.8"]
+leave joka [animation="Fade Out" length="0.8" wait="true"]
+[end_timeline]

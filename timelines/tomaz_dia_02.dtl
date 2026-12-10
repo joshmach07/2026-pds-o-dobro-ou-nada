@@ -1,0 +1,526 @@
+# O DOBRO OU NADA — ROTA TOMAZ — DIA 02
+# "Uma oportunidade suspeita"
+
+label dia_02_inicio
+
+# =========================================================
+# EVENTO 1 — ACORDADO ANTES DE WILLIAM
+# =========================================================
+[background arg="res://cenarios/1casa (1).png" fade="0.0"]
+
+Interior da casa de Tomaz — manhã.
+join tomaz (tomaz_reacoes/calmo2) center [animation="Fade In" wait="true"]
+
+tomaz (tomaz_reacoes/calmo2): Eu disse que ia levantar cedo. Não que seria imediatamente.
+
+leave tomaz [animation="Slide To Right" wait="true"]
+[background arg="res://cenarios/1escritório (3).png" fade="0.5" wait="true"]
+
+Tomaz se arruma e vai para a empresa.
+join tomaz (tomaz_reacoes/calmo) leftmost [animation="Slide From Left" wait="true"]
+join william (william_reacoes/serio2) rightmost [animation="Slide From Right" wait="true"]
+
+william (william_reacoes/serio2): Você chegou antes de mim.
+
+tomaz (tomaz_reacoes/divertido): Gosto de surpreender.
+
+william (william_reacoes/serio): Isso não significa que chegou no horário.
+
+tomaz (tomaz_faces/confiante_face): Mas significa que estou evoluindo.
+update tomaz (tomaz_reacoes/calmo3) leftmost
+
+william (william_reacoes/apontando): Revise isso até o meio-dia.
+
+tomaz (tomaz_reacoes/pensando): É uma tarefa ou uma punição pelo que aconteceu ontem?
+
+william (william_reacoes/serio3): As duas coisas.
+
+William coloca a pasta sobre a mesa.
+update william (william_reacoes/confiante) rightmost
+
+tomaz (tomaz_reacoes/apontando): Isso tem a ver com dinheiro?
+
+william (william_reacoes/serio): Tem a ver com responsabilidade. Comece a trabalhar.
+
+tomaz (tomaz_reacoes/calmo): Já comecei.
+
+leave --All--
+[signal arg="expediente"]
+
+label apos_expediente
+
+# =========================================================
+# EVENTO 2 — MORGANA FALA SOBRE A OPORTUNIDADE
+# =========================================================
+[background arg="res://cenarios/pc.jpg" fade="0.0"]
+
+join tomaz (tomaz_reacoes/calmo) leftmost [animation="Fade In" wait="true"]
+join morgana (morgana_reacoes/livro) rightmost [animation="Slide From Right" wait="true"]
+
+Morgana se aproxima da mesa de Tomaz.
+
+if {desempenho_tomaz} >= 22:
+	morgana (morgana_reacoes/seria): Pelo menos hoje você não dormiu em cima da mesa.
+else:
+	morgana (morgana_reacoes/seria2): Vamos ver se hoje você rende mais do que ontem.
+
+morgana (morgana_reacoes/seria): Entendeu o que está lendo?
+
+tomaz (tomaz_reacoes/pensando): Entendi que há números demais e todos parecem estar me julgando.
+
+morgana (morgana_reacoes/pensando): São dados sobre uma oportunidade de investimento. A empresa está avaliando um novo projeto.
+
+tomaz (tomaz_reacoes/calmo3): Então preciso dizer se é uma boa ideia?
+
+morgana (morgana_reacoes/seria2): Precisa analisar os dados. Mas o relatório está incompleto.
+
+tomaz (tomaz_reacoes/direita): Querem investir sem mostrar tudo?
+
+morgana (morgana_reacoes/seria3): Ou fizeram um relatório malfeito. Não decida só porque o retorno parece alto.
+
+tomaz (tomaz_reacoes/divertido): E se for uma oportunidade única?
+
+morgana (morgana_reacoes/seria): Propostas perigosas costumam parecer urgentes quando querem que você aceite rápido.
+
+- Quero entender tudo antes de decidir.
+	tomaz (tomaz_reacoes/pensando): Quero entender tudo antes de decidir.
+	update morgana (morgana_reacoes/seria) rightmost
+	Morgana aponta as lacunas nas planilhas e explica os riscos do projeto, passando a respeitar a atenção de Tomaz.
+	morgana (morgana_reacoes/livro): Ótimo. Comece conferindo se as projeções batem com o caixa real da empresa.
+	[signal arg="rep +1"]
+
+- Talvez valha a pena arriscar.
+	tomaz (tomaz_reacoes/apontando): Talvez valha a pena arriscar.
+	update morgana (morgana_reacoes/seria3) rightmost
+	Morgana franze a testa e alerta Tomaz para não confundir ambição com impulso.
+	morgana (morgana_reacoes/seria3): Arriscar sem ler as letras miúdas não é coragem, é pressa.
+
+- Vou seguir meu instinto.
+	tomaz (tomaz_reacoes/divertido): Vou seguir meu instinto.
+	morgana (morgana_reacoes/seria4): Instinto não substitui informação.
+	[signal arg="rep -10"]
+
+leave --All--
+
+label evento_3_intervalo
+
+# =========================================================
+# EVENTO 3 — UM INTERVALO INESPERADO
+# =========================================================
+[background arg="res://cenarios/living_room_trabalho.png" fade="0.5" wait="true"]
+
+Área de descanso da empresa — meio da manhã.
+
+join william (william_reacoes/ligando) rightmost [animation="Fade In" wait="true"]
+join tomaz (tomaz_reacoes/calmo) leftmost [animation="Slide From Left" wait="true"]
+
+William tenta ligar a máquina de café. Tomaz percebe que ela está desligada e a liga.
+
+tomaz (tomaz_reacoes/apontando): Pronto.
+
+update william (william_reacoes/serio2) rightmost
+william (william_reacoes/serio2): Eu estava prestes a fazer isso.
+
+tomaz (tomaz_reacoes/divertido): Claro.
+
+update william (william_reacoes/serio) rightmost
+William serve duas xícaras.
+
+tomaz (tomaz_reacoes/pensando): O senhor sempre toma café sozinho?
+
+william (william_reacoes/serio3): Geralmente. Às vezes o dia passa sem que eu converse com alguém sobre outra coisa além de trabalho.
+
+tomaz (tomaz_reacoes/calmo2): Isso parece triste.
+
+william (william_reacoes/serio): É rotina.
+
+tomaz (tomaz_reacoes/pensando): Às vezes chamamos de rotina aquilo que não queremos admitir que nos cansa.
+
+update william (william_reacoes/direita) rightmost
+william (william_reacoes/direita): Você analisa todo mundo assim?
+
+tomaz (tomaz_reacoes/calmo): Só quando tenho tempo para observar.
+
+update william (william_reacoes/serio2) rightmost
+william (william_reacoes/serio2): Você toma cuidado de menos. Mas, no trabalho, errar faz parte. O importante é reconhecer o erro e corrigi-lo.
+
+tomaz (tomaz_reacoes/direita): Não gosto de errar na frente dos outros. Parece que tudo o que fiz antes deixa de importar.
+
+update william (william_reacoes/confiante) rightmost
+william (william_reacoes/confiante): Um erro não apaga o que veio antes. Apenas mostra o que precisa ser corrigido.
+
+tomaz (tomaz_reacoes/pensando): O senhor nunca teve medo de não conseguir?
+
+william (william_reacoes/serio3): Tive. Aprendi a não deixar o medo decidir por mim.
+
+tomaz (tomaz_reacoes/calmo2): Tenho medo de não conseguir ser alguém melhor. De a minha vida nunca começar de verdade.
+
+update william (william_reacoes/confiante2) rightmost
+william (william_reacoes/confiante2): Não confunda velocidade com progresso. Algumas pessoas começam cedo e se perdem; outras demoram e encontram um caminho melhor.
+
+tomaz (tomaz_reacoes/calmo3): Por que está me dizendo isso?
+
+william (william_reacoes/serio): Porque você ainda pode escolher que tipo de pessoa quer ser. Faça seu trabalho com atenção e pare de tentar provar seu valor a cada minuto.
+
+update tomaz (tomaz_reacoes/direita) leftmost
+Tomaz olha para o relógio.
+
+tomaz (tomaz_reacoes/direita): Acho que precisamos voltar.
+
+william (william_reacoes/serio2): Precisamos.
+
+update tomaz (tomaz_reacoes/acenando) leftmost
+Tomaz sai. A máquina começa a funcionar.
+
+tomaz (tomaz_reacoes/divertido): Eu sabia que ela só precisava de incentivo.
+leave tomaz [animation="Slide To Left" wait="true"]
+
+update william (william_reacoes/apontando) rightmost [animation="Bounce" repeat="2"]
+william (william_reacoes/apontando): Volte ao trabalho, Tomaz!
+
+leave --All--
+
+label evento_4_joka_aposta
+
+# =========================================================
+# EVENTO 4 — JOKA TRANSFORMA TUDO EM APOSTA
+# =========================================================
+[background arg="res://cenarios/almoco.png" fade="0.0"]
+
+Área de almoço — meio-dia.
+
+join tomaz (tomaz_reacoes/calmo) leftmost [animation="Fade In" wait="true"]
+join morgana (morgana_reacoes/sentada) center [animation="Fade In" wait="true"]
+join joka (joka_reacoes/mochila) rightmost [animation="Slide From Right" wait="true"]
+
+Joka chega com duas marmitas e um refrigerante.
+
+joka (joka_reacoes/ginde10): Ouvi dizer que vocês estão apostando em um projeto novo.
+
+tomaz (tomaz_reacoes/calmo3): Investindo.
+
+joka (joka_reacoes/pose1): A diferença é que uma palavra usa terno.
+
+morgana (morgana_reacoes/seria2): Você não entende do assunto.
+
+joka (joka_reacoes/ginde10): Entendo que alguém coloca dinheiro, espera dar certo e depois diz que planejou tudo.
+
+tomaz (tomaz_reacoes/divertido): Isso foi estranhamente preciso.
+
+update joka (joka_reacoes/celular) rightmost
+joka (joka_reacoes/celular): Aposto que William aparece em menos de dois minutos para mandar alguém trabalhar.
+
+tomaz (tomaz_reacoes/apontando): Aposto que aparece em um.
+
+morgana (morgana_reacoes/seria3): Não vou participar.
+leave morgana [animation="Slide To Left" wait="true"]
+
+update joka (joka_reacoes/serio2) center
+join william (william_reacoes/apontando) rightmost [animation="Slide From Right" wait="true"]
+
+William aparece no corredor.
+
+william (william_reacoes/apontando): Por que vocês estão parados?
+
+tomaz (tomaz_reacoes/divertido): Ganhei.
+
+joka (joka_reacoes/esquerda): Você trapaceou.
+
+william (william_reacoes/serio2): Voltem ao trabalho.
+
+leave william [animation="Slide To Right" wait="true"]
+update joka (joka_reacoes/ginde10) rightmost
+
+joka (joka_reacoes/ginde10): Minha aposta estava certa.
+
+- Um refrigerante.
+	tomaz (tomaz_reacoes/divertido): Um refrigerante.
+	update joka (joka_reacoes/serio) rightmost
+	joka (joka_reacoes/serio): Você não tem coração, cabelo azul. Toma aí, mas só porque eu sou um homem de palavra.
+	[signal arg="rep +1"]
+
+- Que Joka me ajude com os documentos.
+	tomaz (tomaz_reacoes/apontando): Que Joka me ajude com os documentos.
+	update joka (joka_reacoes/costas) rightmost
+	joka (joka_reacoes/costas): Eu não sei ler planilhas, minha vista embaça com números!
+	Joka tenta escapar, mas acaba ajudando — mesmo empilhando metade das folhas ao contrário.
+
+leave --All--
+
+label evento_5_candido
+
+# =========================================================
+# EVENTO 5 — CÂNDIDO APARECE NA EMPRESA
+# =========================================================
+
+No meio da tarde, Cândido entra com uma sacola de jogos e revistas.
+
+join william (william_reacoes/serio2) leftmost [animation="Fade In" wait="true" mirrored="true"]
+join candido (candido_reacoes/animado) rightmost [animation="Slide From Right" wait="true"]
+
+candido (candido_faces/animado_face): Bom dia, juventude trabalhadora!
+
+william (william_reacoes/serio): Cândido. O que está fazendo aqui?
+
+candido (candido_faces/feliz_face): Visitando antigos colegas. E talvez atrapalhando um pouco.
+
+william (william_reacoes/apontando): Você não trabalha mais aqui.
+
+candido (candido_reacoes/calmo2): Exatamente. Posso ir embora antes de receber bronca.
+
+join joka (joka_reacoes/ginde10) center [animation="Bounce In" wait="true"]
+joka (joka_reacoes/ginde10): Esse homem entendeu a vida.
+
+candido (candido_reacoes/jogando): Vim trazer jogos e conferir se William ainda manda em todos como se fosse dono do mundo.
+
+william (william_reacoes/confiante): Eu sou o chefe.
+
+candido (candido_reacoes/calmo): Chefe não é rei.
+
+leave william [animation="Slide To Left" wait="true"]
+leave joka [animation="Slide To Left" wait="true"]
+
+join tomaz (tomaz_reacoes/calmo) leftmost [animation="Slide From Left" wait="true"]
+Cândido se aproxima de Tomaz.
+
+candido (candido_faces/pensando_face): Você deve ser o novato. Está com cara de quem pensa em ganhar dinheiro.
+
+tomaz (tomaz_reacoes/calmo3): Estou tentando.
+
+candido (candido_reacoes/calmo2): Então lembre-se\: já vi muita gente perder dinheiro achando que tinha encontrado um grande negócio.
+
+join william (william_reacoes/serio3) center [animation="Fade In" wait="true"]
+william (william_reacoes/serio3): Não transforme o escritório em uma palestra.
+leave william [animation="Fade Out" wait="true"]
+
+candido (candido_faces/feliz_face): Toda aposta parece divertida quando o dinheiro ainda está no bolso dos outros.
+
+- Você já perdeu muito dinheiro?
+	tomaz (tomaz_reacoes/pensando): Você já perdeu muito dinheiro?
+	candido (candido_reacoes/calmo): Já perdi o suficiente para aprender que decisões precipitadas e orgulho podem custar caro.
+	[signal arg="rep +1"]
+
+- Você gosta de provocar William?
+	tomaz (tomaz_reacoes/divertido): Você gosta de provocar o William?
+	candido (candido_faces/animado_face): William já foi meu chefe. Gosto de lembrá-lo de que ele não manda em tudo.
+
+- Você gosta mesmo desses jogos?
+	tomaz (tomaz_reacoes/calmo): Você gosta mesmo desses jogos?
+	candido (candido_reacoes/jogando): Gosto. Um jogo bom faz a gente esquecer um pouco dos problemas.
+
+leave --All--
+
+label momento_apostas_dia_02
+
+# =========================================================
+# SISTEMA DE APOSTAS — A TENTAÇÃO NO FIM DO EXPEDIENTE
+# =========================================================
+[background arg="res://cenarios/pc.jpg" fade="0.3" wait="true"]
+join tomaz (tomaz_reacoes/pensando) center [animation="Fade In" wait="true"]
+
+O expediente termina. Antes de sair, o celular de Tomaz vibra com uma notificação da DOBRO.BET.
+
+tomaz (tomaz_reacoes/pensando): Todo mundo hoje falou sobre risco, retorno rápido e dinheiro fácil…
+
+tomaz (tomaz_reacoes/calmo3): Eu ainda tenho R$ {saldo} na conta. Será que vale a pena tentar dobrar isso agora?
+
+- Abrir o site de apostas e arriscar.
+	tomaz (tomaz_reacoes/divertido): Só umas rodadas para testar a sorte. O que pode dar errado?
+	[signal arg="abrir_apostas"]
+	if {saldo} > 1000:
+		update tomaz (tomaz_faces/confiante_face) center
+		tomaz (tomaz_faces/confiante_face): Nada mal… O dinheiro realmente sobe rápido quando a sorte vira.
+	else:
+		if {saldo} < 1000:
+			update tomaz (tomaz_reacoes/esquerda) center
+			tomaz (tomaz_reacoes/esquerda): Droga… Perdi dinheiro à toa. Melhor fechar isso antes que piore.
+		else:
+			update tomaz (tomaz_reacoes/calmo3) center
+			tomaz (tomaz_reacoes/calmo3): Saí no zero a zero. Pelo menos não perdi nada.
+
+- Guardar o celular e ir direto para o parque.
+	update tomaz (tomaz_reacoes/calmo) center
+	tomaz (tomaz_reacoes/calmo): Melhor não. Morgana tem razão — pressa para ganhar dinheiro costuma acabar mal.
+
+leave tomaz [animation="Fade Out" wait="true"]
+
+label cena_final_parque
+
+# =========================================================
+# CENA FINAL — O PARQUE
+# =========================================================
+[background arg="res://cenarios/park2.jpg" fade="0.5"]
+
+Fim da tarde — parque do bairro.
+
+join tomaz (tomaz_reacoes/calmo) leftmost [animation="Slide From Left" wait="true"]
+join joka (joka_reacoes/sentado) center [animation="Fade In" wait="true"]
+join candido (candido_reacoes/calmo2) rightmost [animation="Fade In" wait="true"]
+
+Tomaz chega ao parque. Cândido está com um jogo, Joka sentado, Morgana observa e Kaique treina.
+
+joka (joka_reacoes/ginde10): Olha o investidor do bairro.
+
+tomaz (tomaz_reacoes/divertido): Ainda não fiquei rico.
+
+candido (candido_faces/feliz_face): É porque ainda trabalha para William.
+
+O celular de Cândido vibra.
+
+candido (candido_reacoes/animado): William mandou dizer que ainda consegue ouvir tudo.
+
+leave joka [animation="Fade Out" wait="true"]
+join morgana (morgana_reacoes/seria2) center [animation="Fade In" wait="true"]
+
+morgana (morgana_reacoes/seria2): Você não deveria provocá-lo.
+
+candido (candido_reacoes/calmo2): É justamente por ter saído que posso.
+
+leave morgana [animation="Fade Out" wait="true"]
+join kaique (kaique_faces/kaique_reacoes/bola) center [animation="Slide From Right" wait="true"]
+
+Kaique se aproxima com a bola.
+
+kaique (kaique_faces/kaique_reacoes/bola): Vocês estão falando de aposta?
+
+tomaz (tomaz_reacoes/apontando): De dinheiro e de pessoas que se metem onde não foram chamadas.
+
+candido (candido_faces/pensando_face): Está falando de mim?
+
+tomaz (tomaz_reacoes/divertido): Se a carapuça serviu.
+
+tomaz (tomaz_reacoes/calmo3): Aposto que você não consegue acertar três chutes seguidos no mesmo canto da trave.
+
+kaique (kaique_faces/kaique_reacoes/confiante): E se eu acertar?
+
+tomaz (tomaz_reacoes/calmo): Admito que você é bom.
+
+update kaique (kaique_faces/kaique_reacoes/boladominio) center [animation="Bounce" repeat="3"]
+Kaique chuta três vezes e acerta o mesmo canto.
+
+kaique (kaique_faces/kaique_reacoes/pose): E aí?
+
+tomaz (tomaz_reacoes/acenando): Você é muito bom.
+
+kaique (kaique_faces/kaique_reacoes/confiante): Melhor.
+
+candido (candido_faces/feliz_face): Uma aposta, uma derrota e nenhum dinheiro perdido. Excelente negócio.
+
+tomaz (tomaz_reacoes/divertido): Foi uma decisão estratégica.
+
+leave candido [animation="Fade Out" wait="true"]
+join morgana (morgana_reacoes/seria) rightmost [animation="Fade In" wait="true"]
+
+morgana (morgana_reacoes/seria): Você acabou de admitir que ele ganhou.
+
+leave morgana [animation="Fade Out" wait="true"]
+leave kaique [animation="Fade Out" wait="true"]
+
+- Conversar com Cândido.
+	join candido (candido_reacoes/calmo) rightmost [animation="Fade In" wait="true"]
+	update tomaz (tomaz_reacoes/pensando) leftmost
+	tomaz (tomaz_reacoes/pensando): Você acha que estou fazendo certo?
+	candido (candido_faces/pensando_face): Você quer ganhar dinheiro ou provar que está certo?
+	tomaz (tomaz_reacoes/calmo2): Os dois.
+	candido (candido_reacoes/calmo2): Então vai sofrer bastante.
+	candido (candido_reacoes/calmo): Não deixe o orgulho guiar suas decisões, Tomaz.
+	[signal arg="rep +1"]
+
+- Conversar com Joka.
+	join joka (joka_reacoes/sentado) rightmost [animation="Fade In" wait="true"]
+	tomaz (tomaz_reacoes/calmo): Você apostaria em um projeto que pode mudar sua vida?
+	joka (joka_reacoes/ginde10): Eu já faço isso toda vez que aceito um bico novo.
+	tomaz (tomaz_reacoes/pensando): E funciona?
+	joka (joka_reacoes/pose1): Às vezes ganho. Às vezes aprendo. Às vezes fico sem dinheiro e chamo de experiência espiritual.
+	tomaz (tomaz_reacoes/calmo3): Você ainda quer comprar uma casa?
+	joka (joka_reacoes/serio): Quero. Mas não conte que falei sério.
+	[signal arg="rep +1"]
+
+- Conversar com Kaique.
+	join kaique (kaique_faces/kaique_reacoes/confiante) rightmost [animation="Fade In" wait="true"]
+	tomaz (tomaz_reacoes/calmo): Você sempre joga desse jeito?
+	kaique (kaique_faces/kaique_reacoes/confiante): Quando alguém duvida de mim.
+	tomaz (tomaz_reacoes/divertido): Então é só duvidar que você melhora?
+	kaique (kaique_faces/kaique_reacoes/pose): Eu já sou bom. A dúvida só me irrita o suficiente para mostrar.
+	tomaz (tomaz_reacoes/pensando): Você tem medo de se machucar?
+	kaique (kaique_faces/kaique_reacoes/frente): Tenho medo de não conseguir jogar mais. É diferente.
+	[signal arg="rep +1"]
+
+leave --All--
+
+label encerramento
+
+# =========================================================
+# ENCERRAMENTO — INDO PARA CASA
+# =========================================================
+
+O parque começa a esvaziar. Todos se despedem.
+
+join tomaz (tomaz_reacoes/calmo) leftmost [animation="Fade In" wait="true"]
+join joka (joka_reacoes/mochila) center [animation="Fade In" wait="true"]
+join candido (candido_reacoes/calmo) rightmost [animation="Fade In" wait="true"]
+
+candido (candido_faces/feliz_face): Vou para casa terminar um jogo.
+leave candido [animation="Slide To Right" wait="true"]
+
+join morgana (morgana_reacoes/seria2) rightmost [animation="Fade In" wait="true"]
+morgana (morgana_reacoes/seria2): Você passou o dia dizendo que estava ocupado.
+
+joka (joka_reacoes/mochila): Minha cama está me chamando.
+
+tomaz (tomaz_reacoes/divertido): Ela chama ou você sente falta dela?
+
+joka (joka_reacoes/ginde10): Os dois. É uma relação séria.
+
+leave joka [animation="Slide To Right" wait="true"]
+Joka vai embora. Morgana começa a caminhar.
+
+update morgana (morgana_reacoes/seria) rightmost
+morgana (morgana_reacoes/seria): Vai direto para casa?
+
+tomaz (tomaz_reacoes/pensando): Vou. Preciso pensar na proposta.
+
+morgana (morgana_reacoes/seria3): Pense também no que pode acontecer se der errado.
+
+tomaz (tomaz_reacoes/divertido): Você sempre termina as conversas com uma preocupação?
+
+morgana (morgana_reacoes/seria): Alguém precisa manter você vivo.
+
+tomaz (tomaz_reacoes/calmo3): Isso foi carinho?
+
+morgana (morgana_reacoes/seria2): Responsabilidade profissional.
+
+tomaz (tomaz_reacoes/calmo): Claro.
+
+update morgana (morgana_reacoes/acenando) rightmost
+morgana (morgana_reacoes/acenando): Até amanhã, Tomaz.
+
+tomaz (tomaz_reacoes/acenando): Até amanhã.
+
+leave morgana [animation="Slide To Left" wait="true"]
+
+join kaique (kaique_faces/kaique_reacoes/bola) rightmost [animation="Slide From Right" wait="true"]
+Kaique passa correndo com a bola.
+
+tomaz (tomaz_reacoes/acenando): Até amanhã, Kaique!
+
+kaique (kaique_faces/kaique_reacoes/confiante): Até!
+
+leave kaique [animation="Slide To Left" wait="true"]
+leave tomaz [animation="Fade Out" wait="true"]
+
+[background arg="res://cenarios/1casa (4).png" fade="0.5" wait="true"]
+join tomaz (tomaz_reacoes/pensando) center [animation="Fade In" wait="true"]
+
+Tomaz chega em casa, deixa a mochila e olha os documentos.
+
+tomaz (tomaz_reacoes/pensando): Investir é pensar antes de agir. Apostar é agir antes de pensar… O problema é descobrir qual dos dois estou fazendo.
+
+update tomaz (tomaz_reacoes/calmo2) center
+Ele apaga a luz.
+
+tomaz (tomaz_reacoes/calmo2): Amanhã eu decido.
+
+[signal arg="checkpoint tomaz_Dia_03"]
+jump Tomaz_Dia_03/
+[end_timeline]

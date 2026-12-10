@@ -1,0 +1,23 @@
+[background arg="res://cenarios/karina_good.jpg" fade="1.5"]
+[wait time="0.5"]
+join karina (karina_reacoes/pazeamor) center [animation="Fade In" length="1.0"]
+A tela do aplicativo brilha com a meta alcançada. Karina solta um suspiro de alívio e sorri, sentindo o peso das preocupações diminuindo.
+karina (karina_reacoes/divertida): Consegui... com calma, critério e sem precisar depender de milagre nenhum. Meu futuro na faculdade está ganhando base de verdade.
+leave karina [animation="Fade Out" length="0.8" wait="true"]
+
+[background arg="res://cenarios/predio_fora.jpg" fade="1.5"]
+[wait time="0.5"]
+join karina (karina_reacoes/acenando) leftmost [animation="Fade In" length="1.0"]
+join joka (joka_reacoes/pose1) center [animation="Fade In" length="1.0"]
+join candido (candido_reacoes/animado) rightmost [animation="Fade In" length="1.0"]
+No dia seguinte, Joka aparece na entrada segurando um saquinho de pipoca como se estivesse comemorando título mundial, ao lado de Cândido.
+joka (joka_reacoes/pose1): Aí sim, chefe das planilhas! Meta batida sem explodir a máquina de café! Merece salva de palmas!
+karina (karina_reacoes/brava): Para de fazer cena na porta da empresa, seu bobo! E não ache que eu fiz isso sozinha... quer dizer, eu fiz as contas, mas o bom humor daqui até que ajudou a manter a cabeça no lugar.
+joka (joka_reacoes/ginde10): Sabia! Você curte a minha presença mais do que admite. Aceita uma pipoca? Só tem um pouquinho de manteiga a mais.
+karina (karina_reacoes/divertida): Hmph... só um pouquinho. E vê se não deixa cair no chão!
+candido (candido_reacoes/calmo2): Quando a paciência encontra a consistência, o resultado floresce. Parabéns, Karina — você mostrou que sabe cuidar do que importa.
+karina (karina_reacoes/pazeamor): Obrigada, senhor Cândido. Esse é só o começo.
+leave karina [animation="Fade Out" length="0.8"]
+leave joka [animation="Fade Out" length="0.8"]
+leave candido [animation="Fade Out" length="0.8" wait="true"]
+[end_timeline]

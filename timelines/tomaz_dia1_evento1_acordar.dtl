@@ -1,0 +1,12 @@
+# INÍCIO e 1° dia
+william: <Empty Text Event>
+[background arg="res://cenas/apostando.jpg" fade="2.0" transition="Simple Fade" wait="true"]
+[wait time="1.0"]
+tomaz (tomaz_faces/confiante_face): BOOM! e é mais uma vitória pra conta do pae! passa a grana logo, que é o dobro ou na-
+join tomaz (tomaz_faces/confiante_face) leftmost [animation="Slide In Up"]
+tomaz (tomaz_faces/surpreso_face): *pensamento* hum? que estranho... ninguém aqui sabe meu nome...
+update tomaz (tomaz_faces/triste_face)
+jump Tomaz_Dia_01/
+william: TOMAZ!!!!!!!!! AAAHHHH!!!!!!
+tomaz (tomaz_faces/aborrecido_face): Que estranho... só mais 5 minutinhos de jogo vai...
+jump Tomaz_Dia_01/

@@ -1,0 +1,91 @@
+do Financeiro.salvar_checkpoint("karina", "Karina_Dia_01")
+[background arg="res://cenarios/entrada_escritorio.png" fade="1.5" transition="Fade"]
+[wait time="0.5"]
+join karina (karina_reacoes/seria) center [animation="Fade In" length="1.0"]
+Karina para diante da porta de vidro, respira fundo e confere o celular\: 07h45.
+karina (karina_reacoes/pazeamor): Quinze minutos de antecedência. Tempo perfeito para parecer dedicada sem parecer desesperada.
+leave karina [animation="Fade Out" length="0.8" wait="true"]
+
+[background arg="res://cenarios/1escritório (4).png" fade="1.5" transition="Fade"]
+[wait time="0.5"]
+join karina (karina_reacoes/seria) leftmost [animation="Fade In" length="1.0"]
+join joka (joka_reacoes/serio2) center [animation="Fade In" length="1.0"]
+join morgana (morgana_reacoes/livro) rightmost [animation="Fade In" length="1.0"]
+Ela entra. Perto da janela, Morgana confere relatórios e Joka chacoalha uma impressora fumegante.
+morgana (morgana_reacoes/seria): Bom dia. Você deve ser Karina. Chegou antes do horário e está olhando em volta como se estivesse desarmando um explosivo. Sou Morgana, do controle de processos e da conferência documental.
+karina (karina_reacoes/acenando): Bom dia! Gosto de chegar preparada. Em finanças, quem chega em cima da hora já perdeu a primeira oportunidade do dia.
+joka (joka_reacoes/serio2): Solta esse papel, sua máquina sem coração! Só pedi um gráfico colorido!
+Joka puxa a folha. O papel rasga e confetes voam sobre ele.
+joka (joka_reacoes/pose1): Bem-vinda à área de alta tecnologia da empresa. Eu sou Joka, do setor de agilidade, inovação e sobrevivência ao caos.
+morgana (morgana_reacoes/pensando): Ele representa o setor que pagará o conserto do toner se quebrar mais uma engrenagem.
+karina (karina_reacoes/pensando): Sei usar atalhos, mas pular etapas em contratos ou cálculos de juros costuma terminar com alguém chorando na sala da auditoria.
+leave joka [animation="Fade Out" length="0.8" wait="true"]
+A porta se abre. William entra com uma prancheta, enquanto Joka se encolhe atrás da impressora tentando esconder o estrago.
+join william (william_reacoes/serio) center [animation="Fade In" length="1.0"]
+william (william_reacoes/confiante): O expediente começa às oito, mas Joka já declarou guerra ao maquinário. Karina, sou William, supervisor de operações. Aqui exigimos dados verificados, pontualidade e zero invenções mágicas.
+karina (karina_reacoes/seria): Bom dia, senhor William. Estou aqui para aprender com método e disciplina.
+william (william_reacoes/apontando): Ótimo. Joka, recolha os papéis. Morgana, entregue os manuais à novata.
+leave karina [animation="Fade Out" length="0.8"]
+leave william [animation="Fade Out" length="0.8"]
+leave morgana [animation="Fade Out" length="0.8" wait="true"]
+[wait time="0.5"]
+
+join karina (karina_reacoes/pensando) leftmost [animation="Fade In" length="1.0"]
+join joka (joka_reacoes/serio) center [animation="Fade In" length="1.0"]
+join morgana (morgana_reacoes/pensando) rightmost [animation="Fade In" length="1.0"]
+Karina confere o inventário de custos operacionais. Morgana observa a planilha e Joka esconde uma caixa debaixo da cadeira.
+morgana (morgana_reacoes/seria3): Por que compramos quatrocentas caixas de grampos se só duas pessoas grampeiam papel?
+karina (karina_reacoes/pensando): Se o gasto com suprimentos sobe trinta por cento sem aumento de demanda, ou o estoque está mal dimensionado, ou alguém está estocando material como reserva de valor.
+joka (joka_reacoes/pose1): Grampos são o novo ouro. Quando o sistema cair, quem tiver grampos vai mandar na economia.
+morgana (morgana_reacoes/seria2): Ele comprou grampos banhados a cobre com o fundo de caixa da copa porque achou que davam um ar executivo às notas fiscais.
+karina (karina_reacoes/seria2): Pequenos gastos supérfluos parecem baratos, mas destroem orçamentos. Se você não categoriza o que gasta, o dinheiro que deveria ir para reserva de segurança evapora.
+joka (joka_reacoes/ginde10): Chamar meus grampos de bobagem fere meu espírito empreendedor. Querem café da máquina nova? Apertei todos os botões para ver se saía cappuccino especial.
+morgana (morgana_reacoes/seria4): Não aperte o—
+A máquina solta um apito e um jato de espuma atinge o teto.
+joka (joka_reacoes/pose1): A boa notícia é que o aroma de café com canela subiu duzentos por cento.
+karina (karina_reacoes/brava): A má notícia é que a manutenção emergencial acabou de zerar nossa margem de liquidez do dia.
+morgana (morgana_reacoes/seria4): Anote\: nunca deixar Joka sozinho com equipamentos elétricos.
+joka (joka_reacoes/ginde10): Foi um teste de estresse do maquinário. No mercado financeiro, todo mundo faz isso para ver até onde o sistema aguenta.
+karina (karina_reacoes/brava2): Teste de estresse serve para antecipar crises, não para causá-las com as próprias mãos. Pegue um pano antes que William veja essa catástrofe com cheiro de baunilha.
+Os três correm para limpar a bagunça antes que William apareça.
+leave karina [animation="Fade Out" length="0.8"]
+leave joka [animation="Fade Out" length="0.8"]
+leave morgana [animation="Fade Out" length="0.8" wait="true"]
+
+[background arg="res://cenarios/living_room_trabalho.png" fade="1.5" transition="Fade"]
+[wait time="0.5"]
+join karina (karina_reacoes/pensando) left [animation="Fade In" length="1.0"]
+join joka (joka_reacoes/celular) right [animation="Fade In" length="1.0"]
+Karina lê um relatório sobre a Selic. Joka senta à frente dela com o celular cheio de gráficos verdes e foguetes animados.
+joka (joka_reacoes/celular): Um amigo do meu primo mandou o link de uma sala VIP de investimentos automatizados. O robô promete três por cento de lucro garantido ao dia. Em seis meses, compro um prédio e coloco uma piscina na sala do William.
+karina (karina_reacoes/brava): Três por cento ao dia útil dá mais de noventa por cento ao mês, sem contar juros compostos. Nenhuma multinacional gera isso. De onde você acha que esse dinheiro brota?
+joka (joka_reacoes/pose1): Da eficiência dos micropontos do algoritmo. Quem não arrisca não anda de lancha.
+karina (karina_reacoes/seria2): Se colocar quinhentos reais hoje, semana que vem estará almoçando vento e pedindo dinheiro emprestado. Retorno astronômico com “garantido” é fórmula clássica de esquema ou risco de perda total.
+joka (joka_reacoes/serio): Você é muito estraga-prazeres com essa mania de lógica e bom senso.
+karina (karina_reacoes/seria): Não é estraga-prazeres. Não quero ver você trabalhando até os noventa anos porque perdeu o salário em um robô com desenho de foguetinho.
+joka (joka_reacoes/serio2): O robô tinha um foguetinho bem bonito. Mas vou guardar meus cinquenta reais na conta comum antes que você me dê outra bronca com termos em latim.
+leave karina [animation="Fade Out" length="0.8"]
+leave joka [animation="Fade Out" length="0.8" wait="true"]
+
+[background arg="res://cenarios/exterior.png" fade="1.5" transition="Fade"]
+[wait time="0.5"]
+join karina (karina_reacoes/seria) left [animation="Fade In" length="1.0"]
+join candido (candido_reacoes/animado) right [animation="Fade In" length="1.0"]
+Karina sai do prédio e encontra Cândido regando as plantas do jardim.
+candido (candido_reacoes/animado): Sobreviveu ao primeiro dia sem ser soterrada pelos manuais da Morgana ou pelas ideias do Joka?
+karina (karina_reacoes/divertida): Sobrevivi. O William é sério e o Joka quase colocou o salário em um aplicativo que promete transformar moedas em barras de ouro.
+candido (candido_reacoes/calmo): Já vi muita gente jovem achar que acumular dinheiro rápido é a única coisa que importa.
+karina (karina_reacoes/seria): Para mim, investir não é ficar rica do nada. É ter paz quando um imprevisto acontece e poder pagar meus estudos sem depender de favores.
+candido (candido_reacoes/calm02): Dinheiro bem cuidado é como esse canteiro\: plante a semente certa, regue com paciência e não fique desenterrando a raiz para ver se cresceu. Quem tem pressa demais queima a planta antes da primeira flor.
+karina (karina_reacoes/pensando): Às vezes ficamos tão ansiosos com a grama do vizinho que esquecemos de regar o próprio vaso.
+candido (candido_reacoes/animado): Guarde o método da Morgana, respeite o rigor do William e segure a corda do Joka antes que ele pule de paraquedas sem checar o equipamento.
+karina (karina_reacoes/acenando): Pode deixar, senhor Cândido. Até amanhã!
+leave candido [animation="Fade Out" length="0.8" wait="true"]
+Karina caminha até o ponto de ônibus, sentindo que começou a jornada com equilíbrio entre foco e bom humor.
+leave karina [animation="Fade Out" length="0.8" wait="true"]
+
+[background arg="res://cenarios/ponto.jpg" fade="1.5" transition="Fade"]
+[wait time="0.5"]
+join karina (karina_reacoes/pazeamor) center [animation="Fade In" length="1.0"]
+Ao chegar em casa, ela abre o aplicativo da corretora para fazer seus primeiros aportes do mês.
+[signal arg="karina_investir_dia_1"]
