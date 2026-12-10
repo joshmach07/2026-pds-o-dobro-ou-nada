@@ -18,6 +18,20 @@
 
 ---
 
+PASSO A PASSO:
+
+Como baixar e abrir o jogo "O Dobro ou Nada"
+Abra o navegador e acesse o repositório 2026-pds-o-dobro-ou-nada no GitHub.
+Na coluna da direita, clique em Versões (Releases).
+Abra a versão mais recente, que fica no topo .
+Desça até Ativos (Assets) e clique no arquivo do jogo para baixar . Não baixe "Source code", que traz só o código-fonte.
+Abra a pasta de Downloads. Se o arquivo for .zip, clique com o botão direito e escolha Extrair tudo.
+Dê dois cliques no executável do jogo.
+Se o Windows mostrar um aviso, clique em Mais informações e depois em Executar assim mesmo.
+Com o jogo aberto, clique em Iniciar e aproveite o jogo.
+
+---
+
 **IFPR — Centro de Referência Ponta Grossa**  
 Técnico em Informática Integrado ao Ensino Médio  
 Projeto e Desenvolvimento de Sistemas — 2026
